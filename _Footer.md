@@ -1,1 +1,1 @@
-[www.gapminder.org](http://www.gapminder.org)
+Visit Gapminder at [www.gapminder.org](http://www.gapminder.org)
