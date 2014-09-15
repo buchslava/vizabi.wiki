@@ -63,6 +63,8 @@ The example above dictates that vizabi should show Sweden, Norway and Finland, b
 
 ####Basic template
 
+You can use the following basic example to get started. You may also want to check out the examples folder at `dist/examples/`. There you will find a number of HTML files for reference.
+
 ```
 <html>
 <head>
