@@ -1,1 +1,1 @@
-tbd
+### [< Previous](https://github.com/Gapminder/vizabi/wiki/Strings-and-translation) | [# Home] (https://github.com/Gapminder/vizabi/wiki)
