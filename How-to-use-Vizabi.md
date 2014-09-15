@@ -17,6 +17,7 @@ Add vizabi.js to the head or body of your page:
 <script src="[path-to-vizabi]/dist/vizabi.js"></script>
 ```
 
+
 ####Initializing and rendering vizabi
 
 Vizabi will render itself in a div of your choice. So, you may start a simple bar-chart with the following command:
@@ -28,6 +29,7 @@ Vizabi will render itself in a div of your choice. So, you may start a simple ba
 ```
 
 The initialization format is quite simple: Vizabi(<_name-of-tool_>, <_div-id_>, <_options_>)
+
 
 ####The options
 Vizabi receives an object with the visualization **options**. The options may contain the state, language information, data source and event listeners.
@@ -45,6 +47,7 @@ var myBubbleChart = new Vizabi("bubble-chart", "#bubble-chart", {
 
 The full list of options and further details is explained in the [API Overview](https://github.com/Gapminder/vizabi/wiki/API-Overview).
 
+
 ####The state
 
 The **state** is one of the options object, as seen above. It defines what data is being fetched and displayed in vizabi. Each tool may have some specific characteristics for their states, but in general, they look like the following example:
@@ -60,6 +63,7 @@ state: url.state || {
 ```
 
 The example above dictates that vizabi should show Sweden, Norway and Finland, between 2001 and 2009, with the initial displayed year being 2005, and fetch 3 indicators (lex, gdp and pop), all of which should be linearly rendered.
+
 
 ####Basic template
 
