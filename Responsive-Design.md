@@ -1,1 +1,1 @@
-tbd
+### [< Previous](https://github.com/Gapminder/vizabi/wiki/How-to-create-a-new-component) | [Next Page >](https://github.com/Gapminder/vizabi/wiki/Strings-and-translation)
