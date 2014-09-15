@@ -12,3 +12,5 @@ Yes. See our example pages here: [Vizabi Examples](http://static.gapminder.org/v
 
 ####How can I use it to produce my own visualization and contribute?
 If you would like to use it to produce a new visualization, follow the procedures described in the following pages to the right.
+
+### [Next page >](https://github.com/Gapminder/vizabi/wiki/Quickstart)
