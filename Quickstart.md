@@ -8,7 +8,7 @@ cd vizabi
 ```
 
 ####Installing
-This project uses npm, grunt and bower. Npm is the Node Package Manager, and you will need to have [Node.js](http://nodejs.org/) installed. After Npm is installed, run the following commands:
+This project uses npm, grunt and bower. Npm is the Node Package Manager, and you will need to have [Node.js](http://nodejs.org/) installed. After Npm is installed, run the following commands in the terminal:
 
 ```sh
 npm install -g bower grunt-cli
