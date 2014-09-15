@@ -1,1 +1,1 @@
-tbd
+### [< Previous](https://github.com/Gapminder/vizabi/wiki/Responsive-Design) | [Next Page >](https://github.com/Gapminder/vizabi/wiki/Data-sources-and-querying)
