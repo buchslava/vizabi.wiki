@@ -95,4 +95,6 @@ You can use the following basic example to get started. You may also want to che
 </html>
 ```
 
+***
+
 ##### [< Previous](https://github.com/Gapminder/vizabi/wiki/Quickstart) | [Next Page >](https://github.com/Gapminder/vizabi/wiki/API-Overview)
