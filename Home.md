@@ -1,5 +1,7 @@
 ![Gapminder Vizabi](https://camo.githubusercontent.com/76400d9b1e040adb6ee41490de1c311ce967fd05/687474703a2f2f6936302e74696e797069632e636f6d2f35627a6939652e6a7067)
 
+_Current version:_ 0.4
+
 Welcome to the vizabi wiki! Here you can find information and documentation about the project.
 
 ####What is Vizabi?
