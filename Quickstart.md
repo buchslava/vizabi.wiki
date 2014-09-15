@@ -26,4 +26,6 @@ grunt dev
 
 Grunt will automatically start a local server and open the example pages in your browser at [http://localhost:9000/](http://localhost:9000/)
 
+***
+
 ##### [< Previous](https://github.com/Gapminder/vizabi/wiki) | [Next Page >](https://github.com/Gapminder/vizabi/wiki/How-to-use-Vizabi)
