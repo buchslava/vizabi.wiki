@@ -18,7 +18,7 @@ In order to build the project in development mode, type the following.
 grunt dev
 ```
 
-Available build options: grunt [dev|build]
+> Available build options: grunt [dev|build]
 > If you omit the option dev, the project will be built in the dist folder, but will not run on a local server
 
 You should now see the examples page in your browser
