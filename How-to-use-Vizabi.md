@@ -31,4 +31,8 @@ The initialization format is quite simple: Vizabi(<_name-of-tool_>, <_div-id_>, 
 
 ####The options
 
+####The state
+
+####Basic template
+
 ##### [< Previous](https://github.com/Gapminder/vizabi/wiki/Quickstart) | [Next Page >](https://github.com/Gapminder/vizabi/wiki/API-Overview)
