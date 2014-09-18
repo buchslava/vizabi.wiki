@@ -5,14 +5,18 @@ _Current version:_ 0.4
 Welcome to the vizabi wiki! Here you can find information and documentation about the project.
 
 ####What is Vizabi?
-Gapminder Vizabi is our framework for developing data visualizations supporting mobile devices, responsiveness, localization, embedding support and unified data schema.
+Gapminder Vizabi is our framework for developing data visualizations supporting mobile devices, responsiveness, localization, embedding support and unified data schema. You can use Vizabi to create a new visualization based on your data or modify our set of vizualization tools.  
 
 ####Can I see it in action?
 Yes. See our example pages here: [Vizabi Examples](http://static.gapminder.org/vizabi-recent/examples/bar-chart/multiple-states.html).
 
-####How can I use it to produce my own visualization and contribute?
-If you would like to use it to produce a new visualization, follow the procedures described in the following pages to the right. And if you're willing to help us out, you're more than welcome to contribute!
 
-***
+#### Contribution
+The following list provides some parts that Vizabi will benefit from your contribution:
+* Unit Testing: Write Unit Tests for Vizabi. The priority is with base classes, of course.
+* Tools & Components: Create More tools for Vizabi. [D3js](www.d3js.org) gallery has inspiring examples: [https://github.com/mbostock/d3/wiki/Gallery](D3 Gallery)
+* Styles: Contribute to Vizabi by enhancing the user experience. 
+
+
 
 ##### [Next page >](https://github.com/Gapminder/vizabi/wiki/Quickstart)
