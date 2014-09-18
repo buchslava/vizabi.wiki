@@ -19,7 +19,7 @@ The following options are available:
 | option     | description                                                                                                | type     | default   |
 |------------|------------------------------------------------------------------------------------------------------------|----------|-----------|
 | state      | The state of the visualization to be shown                                                                 | object   | {}        |
-| data       | Data reader and data source related information. The path shown in the example below shows that the tag special tag {{LANGUAGE}} is supported. {{LANGUAGE}} Is then replaced with the language string (next option)                                                            | object   | {}        |
+| data       | Data reader and data source related information. The path shown in the example below shows that the tag special tag ```{{LANGUAGE}}``` is supported. ```{{LANGUAGE}}``` Is then replaced with the language string (next option)                                                            | object   | {}        |
 | language   | Initial language                                                                                           | string   | ""        |
 | ui_strings | Strings to be used in the visualization, with multi-language support                                       | object   | {}        |
 | bind       | Object with callback functions to be called in certain events, such as "change:state" or "change:language" | object   | {}        |
