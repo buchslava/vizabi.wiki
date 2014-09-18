@@ -2,9 +2,9 @@
 
 In order to create a Vizabi tool, follow these steps:
 
-1. Create a folder called ```my-tool-name``` under ```tools/```.
-2. Inside the folder create three files: ```my-tool-name.js```, ```my-tool-name.scss``` and ```my-tool-name.html```. The JavaScript file will contain the module code and Sass files will embed the styling and template of your tool will be in the HTML page.
-3. Code your tool's Javascript module. You need to impelement an ```init``` method in which you can call the init function of the module you are extending, namely component. In Vizabi queries are implemented at tool level, therefore you need to initialize the query in your tool module
+* Create a folder called ```my-tool-name``` under ```tools/```.
+* Inside the folder create three files: ```my-tool-name.js```, ```my-tool-name.scss``` and ```my-tool-name.html```. The JavaScript file will contain the module code and Sass files will embed the styling and template of your tool will be in the HTML page.
+* Code your tool's Javascript module. You need to impelement an ```init``` method in which you can call the init function of the module you are extending, namely component. In Vizabi queries are implemented at tool level, therefore you need to initialize the query in your tool module
 
 ```js
 var myTool = Tool.extend({
@@ -32,7 +32,7 @@ var myTool = Tool.extend({
 
     return myTool;
 ```
-4. Code your HTML template to contain different divs for each component. The following template has a title and a tool in which ```time-slider``` and ```buttonlist``` sub-components exist:
+* Code your HTML template to contain different divs for each component. The following template has a title and a tool in which ```time-slider``` and ```buttonlist``` sub-components exist:
 ```html
 <div class="<%- (name || "") %> vizabi-tool">
 	<div class="my-tool-title"></div>
@@ -45,7 +45,7 @@ var myTool = Tool.extend({
 	</div>
 </div>
 ```
-5. Create your tool styles with SASS like the following code:
+* Create your tool styles with SASS like the following code:
 ```css
 @import '../_tool.scss';
 
