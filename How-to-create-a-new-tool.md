@@ -1,1 +1,0 @@
-##### [< Previous](https://github.com/Gapminder/vizabi/wiki/Base,-Tools-and-Components) | [Next Page >](https://github.com/Gapminder/vizabi/wiki/How-to-create-a-new-component)
