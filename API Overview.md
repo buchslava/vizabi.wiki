@@ -28,51 +28,51 @@ The following options are available:
 #####Example
 
 **state**
+```
 options = {
-        state: {
-            show: {
-                geo: ['swe', 'nor','world'],
-                'geo.category': ['country', 'planet']
-            },
-            timeRange: ["2000-2009"],
-            time: 2007,
-            indicator: ['lex', 'gdp', 'pop'],
-            scale: ['linear', 'linear', 'linear'],
-            unit: [1, 1000000, 1000]
+    state: {
+        show: {
+            'geo': ['swe', 'nor','world'],
+            'geo.category': ['country', 'planet']
         },
-        data: {
-            reader: 'local-json',
-            path: '../../data-waffles/hello-world/{{LANGUAGE}}/response.json'
+        timeRange: ["2000-2009"],
+        time: 2007,
+        indicator: ['lex', 'gdp', 'pop'],
+        scale: ['linear', 'linear', 'linear'],
+        unit: [1, 1000000, 1000]
+    },
+    data: {
+        reader: 'local-json',
+        path: '../../data-waffles/hello-world/{{LANGUAGE}}/response.json'
+    },
+    language: "en",
+    ui_strings: {
+        en: {
+            "title": "Table Title",
+            "timeslider/play": "Play",
+            "timeslider/pause": "Pause"
         },
-
-        //language
-        language: "en",
-        ui_strings: {
-            en: {
-                "title": "Table Title",
-                "timeslider/play": "Play",
-                "timeslider/pause": "Pause"
-            },
-            pt: {
-                "title": "Título da Tabela",
-                "timeslider/play": "Iniciar",
-                "timeslider/pause": "Parar"
-            }
-        },
-
-        bind: {
-            'change:state': function(state) {
-                showState(state);
-            },
-            'change:query': function(query) {
-                showQuery(query);
-            }
-        },
-
-        ready: function() {
-            console.log("Bubble Chart is ready!")
+        pt: {
+            "title": "Título da Tabela",
+            "timeslider/play": "Iniciar",
+            "timeslider/pause": "Parar"
         }
+    },
+
+    bind: {
+        'change:state': function(state) {
+            showState(state);
+        },
+        'change:query': function(query) {
+            showQuery(query);
+        }
+    },
+
+    ready: function() {
+        console.log("Bubble Chart is ready!")
     }
+}
+```
 
 ###Changing options after initialization
 
@@ -84,7 +84,7 @@ The new options with overwrite the current ones. Example:
 var newOption = {
     state: {
         show: {
-            geo: ['world'],
+            'geo': ['world'],
             'geo.category': ['planet']
         },
         time: 2000,
