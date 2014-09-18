@@ -54,9 +54,12 @@ The **state** is one of the options object, as seen above. It defines what data 
 
 ```
 state: {
-    entity: ['country/swe', 'country/nor', 'country/fin'],
-    timeRange: ["2001-2009"],
-    time: 2005,
+    show: {
+          'geo': ['swe', 'nor','world'],
+          'geo.category': ['country', 'planet']
+    },
+    timeRange: ["2000-2009"],
+    time: 2007,
     indicator: ['lex', 'gdp', 'pop'],
     scale: ['linear', 'linear', 'linear']
 }
