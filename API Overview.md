@@ -4,7 +4,7 @@ In the previous page, it was explained how to start vizabi in a simple HTML page
 
 The options is the third parameter in Vizabi initialization function:
 
-```
+```js
 var myBubbleChart = new Vizabi("bubble-chart", "#bubble-chart", {
    state: { ... },
    data: { ... },
@@ -13,8 +13,25 @@ var myBubbleChart = new Vizabi("bubble-chart", "#bubble-chart", {
    ready: function() { ... }
 });
 ```
+The Vizabi object contains a function called ```setOptions(<div selector>, <new options>)``` which allows you to change the options during run-time, after the tool has already been rendered. This might be specially useful if you want to set new configuration options based on external user interaction. Vizabi always overwrites the new options with the current ones:
 
-The following options are available:
+```js
+var newOption = {
+    state: {
+        show: {
+            'geo': ['world'],
+            'geo.category': ['planet']
+        },
+        time: 2000,
+        indicator: ['lex', 'gdp', 'pop'],
+        scale: ['linear', 'linear', 'linear'],
+        unit: [1, 1000000, 1000]
+    }
+};
+myVizabi.setOptions("#bubble-chart", newOption);
+```
+
+#### List of all available options:
 
 | option     | description                                                                                                | type     | default   |
 |------------|------------------------------------------------------------------------------------------------------------|----------|-----------|
@@ -25,9 +42,9 @@ The following options are available:
 | bind       | Object with callback functions to be called in certain events, such as "change:state" or "change:language" | object   | {}        |
 | ready      | Callback function to be called when the visualization is fully rendered                                    | function | undefined |
 
-#####Example
+####Example
 
-```
+```js
 options = {
     state: {
         show: {
@@ -73,29 +90,9 @@ options = {
 }
 ```
 
-###Changing options after initialization
 
-The Vizabi object contains a function called ```setOptions(<div selector>, <new options>)``` which allows you to change the options during run-time, after the tool has already been rendered. This might be specially useful if you want to set new configuration options based on external user interaction.
 
-The new options with overwrite the current ones. Example:
-
-```
-var newOption = {
-    state: {
-        show: {
-            'geo': ['world'],
-            'geo.category': ['planet']
-        },
-        time: 2000,
-        indicator: ['lex', 'gdp', 'pop'],
-        scale: ['linear', 'linear', 'linear'],
-        unit: [1, 1000000, 1000]
-    }
-};
-myVizabi.setOptions("#bubble-chart", newOption);
-```
-
-*Obs: currently, only state and language options are supported under setOptions*
+*Note: currently, only state and language options are supported in setOptions method*
 
 ***
 
