@@ -6,7 +6,7 @@ Welcome to the vizabi wiki! Here you can find information and documentation abou
 Gapminder Vizabi is our framework for developing data visualizations supporting mobile devices, responsiveness, localization, embedding support and unified data schema. You can use Vizabi to create a new visualization based on your data or modify our set of vizualization tools.  
 
 ####Can I see it in action?
-Yes. See our example pages here: [Vizabi Examples](http://static.gapminder.org/vizabi-recent/examples/bar-chart/multiple-states.html).
+Yes. See our example pages here: [Vizabi Examples](http://static.gapminder.org/vizabi-recent/examples).
 
 
 #### Contribution
