@@ -35,12 +35,12 @@ myVizabi.setOptions("#bubble-chart", newOption);
 
 | option     | description                                                                                                | type     | default   |
 |------------|------------------------------------------------------------------------------------------------------------|----------|-----------|
-| state      | The state of the visualization to be shown                                                                 | object   | {}        |
-| data       | Data reader and data source related information. The path shown in the example below shows that the tag special tag ```{{LANGUAGE}}``` is supported. ```{{LANGUAGE}}``` Is then replaced with the language string (next option)                                                            | object   | {}        |
-| language   | Initial language                                                                                           | string   | ""        |
-| ui_strings | Strings to be used in the visualization, with multi-language support                                       | object   | {}        |
-| bind       | Object with callback functions to be called in certain events, such as "change:state" or "change:language" | object   | {}        |
-| ready      | Callback function to be called when the visualization is fully rendered                                    | function | undefined |
+| state      | The state of the visualization tool                                                                 | object   | {}        |
+| data       | The data which visualization tool will show. It includes a data reader and a path to data file   | object   | {}        |
+| language   |Localization Language ID to be used based on [ISO 639-1 standard](http://en.wikipedia.org/wiki/ISO_639-1 )                                                                                         | string   | ""        |
+| ui_strings | Localization strings to be used in the visualization, with multi-language support                                       | object   | {}        |
+| bind       | Callback functions for certain events such as ```change:state``` or ```change:language``` | object   | {}        |
+| ready      | Callback function for when the visualization tool and all its components are rendered                                    | function | undefined |
 
 ####Example
 
