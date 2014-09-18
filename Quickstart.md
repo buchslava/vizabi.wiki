@@ -1,14 +1,29 @@
 ####Cloning
-
-In order to run vizabi locally, clone it to your machine.
+In order to run vizabi locally, clone it:
 
 ```sh
 git clone http://github.com/Gapminder/vizabi
 cd vizabi
 ```
 
+##Dependencies
+Vizabi depends on [Npm](https://github.com/npm/npm), [Bower](https://github.com/bower/bower) and [Grunt](https://github.com/gruntjs/grunt). 
+
+**Npm** is a package manager for [Nodejs](http://nodejs.org/) and therefore requires [Node.js](http://nodejs.org/) to be installed. Here is a tutorial to install Node: [Installing Node.js via Package Managers](https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager). 
+
+**Bower** is a package manager and you can install it with npm:
+
+    $ npm install -g bower
+
+**Grunt** is the Javascript task runner and can also be installed with npm:
+
+    $ npm install -g grunt-cli
+
+Now that you have all Vizabi's dependencies in place, you can install Vizabi.
+
+
 ####Installing
-This project uses npm, grunt and bower. Npm is the Node Package Manager, and you will need to have [Node.js](http://nodejs.org/) installed. After Npm is installed, run the following commands in the terminal:
+run the following commands in the terminal:
 
 ```sh
 npm install -g bower grunt-cli
