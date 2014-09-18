@@ -39,7 +39,7 @@ In order to run the project in development mode, type the following:
 ```sh
 grunt dev
 ```
-With this, Grunt will automatically start a local server and open the example pages in your browser at [http://localhost:9000/](http://localhost:9000/). Vizabi support Grunt tasks such as ```watch```, ```copy``` to ease development in this mode.
+With this, Grunt will automatically start a local server and open the example pages in your browser at [http://localhost:9000/](http://localhost:9000/). You can see the list of data visualization examples . Vizabi support Grunt tasks such as ```watch```, ```copy``` to ease development in this mode.
 
 In order to build the project, type the following:
 ```sh
