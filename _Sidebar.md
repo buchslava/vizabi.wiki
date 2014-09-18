@@ -9,7 +9,7 @@
 * [API Overview](https://github.com/Gapminder/vizabi/wiki/API-Overview)
   * [Options](https://github.com/Gapminder/vizabi/wiki/API-Overview#options)
   * [Changing options in run-time](https://github.com/Gapminder/vizabi/wiki/API-Overview#changing-options-after-initialization)
-* [Base modules](https://github.com/Gapminder/vizabi/wiki/Base,-Tools-and-Components)
+* [Base,Tools and Components](https://github.com/Gapminder/vizabi/wiki/Base,-Tools-and-Components)
 * [How to create a new tool](https://github.com/Gapminder/vizabi/wiki/How-to-create-a-new-tool)
 * [How to create a new component](https://github.com/Gapminder/vizabi/wiki/How-to-create-a-new-component)
 * [Responsive Design](https://github.com/Gapminder/vizabi/wiki/Responsive-Design)
