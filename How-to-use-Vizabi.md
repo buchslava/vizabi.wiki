@@ -53,7 +53,7 @@ The full list of options and further details is explained in the [API Overview](
 The **state** is one of the options object, as seen above. It defines what data is being fetched and displayed in vizabi. Each tool may have some specific characteristics for their states, but in general, they look like the following example:
 
 ```
-state: url.state || {
+state: {
     entity: ['country/swe', 'country/nor', 'country/fin'],
     timeRange: ["2001-2009"],
     time: 2005,
