@@ -91,7 +91,7 @@ You can use the following basic example to get started. You may also want to che
 		// starting vizabi
 		var myBarChart = new Vizabi("bar-chart", "#my-example", {
 			state: { ... },
-			language: { ... }
+			language: "en"
 		});
 	</script>
 
