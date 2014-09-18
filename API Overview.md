@@ -27,7 +27,6 @@ The following options are available:
 
 #####Example
 
-**state**
 ```
 options = {
     state: {
