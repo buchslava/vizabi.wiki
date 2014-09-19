@@ -12,7 +12,7 @@ Yes. See our example pages here: [Vizabi Examples Index](http://static.gapminder
 #### Contribution
 The following list provides some parts that Vizabi will benefit from your contribution:
 * Unit Testing: Write Unit Tests for Vizabi. The priority is with base classes, of course.
-* Tools & Components: Create More tools for Vizabi. [D3js](www.d3js.org) gallery has inspiring examples: [https://github.com/mbostock/d3/wiki/Gallery](D3 Gallery)
+* Tools & Components: Create More tools for Vizabi. [D3js](www.d3js.org) gallery has inspiring examples: [D3 Gallery](https://github.com/mbostock/d3/wiki/Gallery)
 * Styles: Contribute to Vizabi by enhancing the user experience. 
 
 
