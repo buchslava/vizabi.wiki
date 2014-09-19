@@ -2,7 +2,7 @@
 In order to run vizabi locally, clone it:
 
 ```sh
-git clone http://github.com/Gapminder/vizabi
+git clone https://github.com/Gapminder/vizabi
 cd vizabi
 ```
 
