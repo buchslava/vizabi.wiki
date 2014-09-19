@@ -60,4 +60,4 @@ var myTool = Tool.extend({
 
 ***
 
-#####[< Previous](https://github.com/Gapminder/vizabi/wiki/Vizabi-Base-Modules) | [Next Page >](https://github.com/Gapminder/vizabi/wiki/How-to-create-a-new-component)
+#####[< Previous](https://github.com/Gapminder/vizabi/wiki/Vizabi-Base-Modules) | [Next Page >](https://github.com/Gapminder/vizabi/wiki/How-to-create-a-Vizabi-component)
