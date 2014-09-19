@@ -11,7 +11,7 @@
   * [Changing options in run-time](https://github.com/Gapminder/vizabi/wiki/API-Overview#changing-options-after-initialization)
 * [Base Modules](https://github.com/Gapminder/vizabi/wiki/Vizabi-Base-Modules)
 * [How to create a Vizabi tool](https://github.com/Gapminder/vizabi/wiki/How-to-create-a-Vizabi-tool)
-* [How to create a new component](https://github.com/Gapminder/vizabi/wiki/How-to-create-a-new-component)
+* [How to create a Vizabi component](https://github.com/Gapminder/vizabi/wiki/How-to-create-a-Vizabi-component)
 * [Responsive Design](https://github.com/Gapminder/vizabi/wiki/Responsive-Design)
 * [Strings and translation](https://github.com/Gapminder/vizabi/wiki/Strings-and-translation)
 * [Data sources and querying](https://github.com/Gapminder/vizabi/wiki/Data-sources-and-querying)
