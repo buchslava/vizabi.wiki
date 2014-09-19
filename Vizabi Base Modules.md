@@ -82,4 +82,6 @@ Data is an extension of class modules that loads data by calling Vizabi data rea
 Util is a singleton module that provides a set of toolkit functions.
 
 
-### [< Previous](https://github.com/Gapminder/vizabi/wiki/API-Overview) | [Next Page >](https://github.com/Gapminder/vizabi/wiki/How-to-create-a-Vizabi-tool)
+***
+
+##### [< Previous](https://github.com/Gapminder/vizabi/wiki/API-Overview) | [Next Page >](https://github.com/Gapminder/vizabi/wiki/How-to-create-a-Vizabi-tool)
