@@ -42,4 +42,6 @@ In this example, we are showing countries which are the ones from ```show``` att
 
 
 
-### [< Previous](https://github.com/Gapminder/vizabi/wiki/Strings-and-translation) | [# Home] (https://github.com/Gapminder/vizabi/wiki)
+***
+
+##### [< Previous](https://github.com/Gapminder/vizabi/wiki/Strings-and-translation) | [# Home] (https://github.com/Gapminder/vizabi/wiki)
