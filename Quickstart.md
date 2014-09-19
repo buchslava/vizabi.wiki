@@ -24,10 +24,9 @@ Now that you have all Vizabi's dependencies in place, you can install Vizabi.
 
 
 ####Installing
-run the following commands in the terminal:
+After installing grunt and bower, run the following commands in the terminal:
 
 ```sh
-npm install -g bower grunt-cli
 npm install
 bower install
 ```
