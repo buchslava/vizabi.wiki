@@ -34,7 +34,8 @@ var query = [{
                   geo: this.model.getState("show").geo,
                  'geo.category': this.model.getState("show")['geo.category'],
                   time: this.model.getState("timeRange")
-              }}];
+              }
+}];
 ```
 
 
