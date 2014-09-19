@@ -38,7 +38,7 @@ var query = [{
 }];
 ```
 
-In this example, we are showing countries which are the ones from show attribute of state within the ```timeRange``` that was set in the state. You can see that getting attributes from the state is done via ```model```.
+In this example, we are showing countries which are the ones from ```show``` attribute of state within the ```timeRange``` that was set in the state. You can see that getting attributes from the state is done via ```model```.
 
 
 
