@@ -20,4 +20,7 @@ In order to use the feature, simply put your test inside the ```<% %>``` tag and
 ```
 In case you set the current language to another one via ```setOptions("language", "new-language-id")```, Vizabi will update the strings according to the new change.
 
-### [< Previous](https://github.com/Gapminder/vizabi/wiki/Responsive-Design) | [Next Page >](https://github.com/Gapminder/vizabi/wiki/Data-sources-and-querying)
+
+***
+
+##### [< Previous](https://github.com/Gapminder/vizabi/wiki/Responsive-Design) | [Next Page >](https://github.com/Gapminder/vizabi/wiki/Data-sources-and-querying)
