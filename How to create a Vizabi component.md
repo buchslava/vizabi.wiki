@@ -70,4 +70,7 @@ var myComponent = Component.extend({
 ```
 
 Note: It is possible to create a new Vizabi module only by adding the Javascript module. See Vizabi's ```geo-picker``` component for more details.
-### [< Previous](https://github.com/Gapminder/vizabi/wiki/How-to-create-a-new-tool) | [Next Page >](https://github.com/Gapminder/vizabi/wiki/Responsive-Design)
+
+***
+
+##### [< Previous](https://github.com/Gapminder/vizabi/wiki/How-to-create-a-Vizabi-tool) | [Next Page >](https://github.com/Gapminder/vizabi/wiki/Responsive-Design)
