@@ -7,6 +7,7 @@ Gapminder Vizabi is our framework for developing visual exploration tools that w
 
 ####Can I see it in action?
 Yes. See our example pages here: [Vizabi Examples Index](http://static.gapminder.org/vizabi-recent/examples). If you want to check out even more examples, check our [Vizabi Examples Repo] (https://github.com/Gapminder/vizabi-examples).
+ 
 
 ####Javascript Statis Analysis Visualization
 [Plato](https://github.com/es-analysis/plato)'s static code analysis of version 0.4 can be found here: [Vizabi Plato ](http://static.gapminder.org/vizabi-recent/report/). 
