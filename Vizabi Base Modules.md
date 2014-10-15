@@ -9,7 +9,7 @@ Class module handles the way Vizabi makes use of inheritance. This module is the
 Class modules acts as the base class that Vizabi ```components```, ```tools``` and ```data manager``` modules extend.
 
 ####Core
-Core module is an extension of class module that instantiates the tool that you defined in vizabi constructor, sets the options and bind the events that you have passed in the options. It also keeps an object containing all tools that are created.
+Core module is an extension of [class](####Class) module that instantiates the tool that you defined in vizabi constructor, sets the options and bind the events that you have passed in the options. It also keeps an object containing all tools that are created.
 
 ```js
 var core = Class.extend({
