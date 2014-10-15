@@ -9,7 +9,7 @@ Class module handles the way Vizabi makes use of inheritance. This module is the
 Class modules acts as the base class that Vizabi ```components```, ```tools``` and ```data manager``` modules extend.
 
 ####Core
-Core module is an extension of [class](#class) module that instantiates the tool that you defined in vizabi constructor, sets the options and bind the events that you have passed in the options. It also keeps an object containing all tools that are created.
+Core module is an extension of [class](#class) module that instantiates the [tool](#tool) that you defined in [vizabi constructor](#vizabi-constructor), sets the [options](https://github.com/Gapminder/vizabi/wiki/API-Overview#options) and bind the events that you have passed in the options. It also keeps an object containing all tools that are created.
 
 ```js
 var core = Class.extend({
@@ -23,7 +23,7 @@ var core = Class.extend({
     });
 ```
 ####Component
-Component module is an extension of class module and plays an important role. It has a render function that ensures that the loading of a component is done after the its templates are loaded. It also handles localization functionalities within a component. 
+Component module is an extension of [class](#class) module and plays an important role. It has a render function that ensures that the loading of a component is done after the its templates are loaded. It also handles [localization](#localization) functionalities within a component. 
 
 ```js
 var Component = Class.extend({
@@ -43,7 +43,7 @@ var Component = Class.extend({
 });
 ```
 ####Tool
-Tool module is an extension of component module. Tool module has a profile that is used for its layout, a tool-model module that keeps tool options, a render function and load function to load data.
+Tool module is an extension of [component](#component) module. Tool module has a profile that is used for its [layout](#layout), a tool-model module that keeps tool options, a render function and load function to load data.
 ```js
 var Tool = Component.extend({
         init: function(parent, options) {
@@ -69,14 +69,14 @@ Layout modules handles the styling of vizabi to enable responsiveness and a bett
 
 
 ####Model
-Model module is an extension of class module in which options are stored. Model includes getter and setter methods for each attribute in options. Model also has a loads data function that is mainly used by Vizabi components to load data.
+Model module is an extension of [class](#class) module in which options are stored. Model includes getter and setter methods for each attribute in options. Model also has a loads data function that is mainly used by Vizabi components to load data.
 
 
 ####Tool-model
-Tool-model is an extension of the model specifically used within tools to get and set state and data of a tool.
+Tool-model is an extension of the [model](#model) specifically used within [tools](#tool) to get and set state and data of a tool.
 
 ####data
-Data is an extension of class modules that loads data by calling Vizabi data readers and performs basic query caching to avoid unnecessary reloading of the data that is already loaded.
+Data is an extension of [class](#class) modules that loads data by calling Vizabi data readers and performs basic query caching to avoid unnecessary reloading of the data that is already loaded.
 
 ####Util
 Util is a singleton module that provides a set of toolkit functions.
