@@ -66,7 +66,7 @@ state: {
 }
 ```
 
-The example above dictates that Vizabi should show Sweden, Norway and Finland, between 2001 and 2009, with the initial displayed year being 2005, and fetch 3 indicators (lex, gdp and pop), all of which should be linearly scaled on the axis.
+The example above dictates that Vizabi should show Sweden, Norway and Finland, between 2001 and 2009, with the initial displayed year being 2007, and fetch 3 indicators (lex, gdp and pop), all of which should be linearly scaled on the axis.
 
 
 #####Language
