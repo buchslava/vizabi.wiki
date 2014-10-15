@@ -9,7 +9,7 @@ Class module handles the way Vizabi makes use of inheritance. This module is the
 Class modules acts as the base class that Vizabi ```components```, ```tools``` and ```data manager``` modules extend.
 
 ####Core
-Core module is an extension of [class](#class) module that instantiates the [tool](#tool) that you defined in [vizabi constructor](https://github.com/Gapminder/vizabi/wiki/API-Overview#options), sets the [options](https://github.com/Gapminder/vizabi/wiki/API-Overview#options) and bind the events that you have passed in the options. It also keeps an object containing all tools that are created.
+Core module is an extension of [class](#class) module that instantiates the [tool](#tool) that you defined in [vizabi constructor](https://github.com/Gapminder/vizabi/wiki/API-Overview#options), sets the [options](https://github.com/Gapminder/vizabi/wiki/API-Overview#options) and bind the events that you have passed in the options. It also keeps an object containing all [tools](#tool) that are created.
 
 ```js
 var core = Class.extend({
