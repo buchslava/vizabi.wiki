@@ -8,48 +8,61 @@ git clone https://github.com/Gapminder/vizabi
 cd vizabi
 ```
 
-I you don't know what these lines mean then install [GitHub client for Windows](https://windows.github.com/)
-Then return to [Vizabi page on Github](https://github.com/Gapminder/vizabi/) and press `Clone in desktop`
-![](https://help.github.com/assets/images/help/repository/clone_in_mac.jpg)
+I you don't know what these lines mean then install [GitHub client for Windows](https://windows.github.com/). Then return to [Vizabi page on Github](https://github.com/Gapminder/vizabi/) and press `Clone in desktop` button to the left. The installed GitHub client should ask you where to put the files and then automatically proceed with cloning:  
+
+<img src="https://help.github.com/assets/images/help/repository/clone_in_mac.jpg" alt="" height="150"/>
+<img src="http://angieskazka.github.io/quickstart-images/11.png" alt="" height="150"/>
+<img src="http://angieskazka.github.io/quickstart-images/12.PNG" alt="" height="150"/>
 
 ####Dependencies
-Vizabi depends on [Npm](https://github.com/npm/npm), [Bower](https://github.com/bower/bower) and [Grunt](https://github.com/gruntjs/grunt). 
+Vizabi depends on [Node](http://nodejs.org/), [Bower](https://github.com/bower/bower), [Grunt](https://github.com/gruntjs/grunt), and [SASS](http://sass-lang.com/). *SASS depends on [Ruby](https://www.ruby-lang.org/) and [RubyGems](https://rubygems.org/pages/download).*  
+All dependencies together take around 100 MB of disk space.
 
-**Npm** is a package manager for [Nodejs](http://nodejs.org/) and therefore requires [Node.js](http://nodejs.org/) to be installed. Here is a tutorial to install Node: [Installing Node.js via Package Managers](https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager). 
+**Node** is a platform for building network applications. [Install it](http://nodejs.org/) first. When done you will be able to use the included Node Package Manager to install Bower and Grunt. You can verify the installation by opening command line (in any folder) and checking the version, like this:
+  
+<img src="http://angieskazka.github.io/quickstart-images/21.PNG" alt="" style="width: 400px; border: 1px solid lightgrey"/>
 
-**Bower** is a package manager and you can install it with npm:
-```sh
-$ sudo npm install -g bower
+**Bower** is a package manager that will sort out all the libraries that are needed for vizabi. Type in the command line (again, in any folder, since the key -g means global installation):
+
+``` npm install -g bower
 ```
 
-**Grunt** is the Javascript task runner and can also be installed with npm:
-```sh
-$ sudo npm install -g grunt-cli
+*Note:* You may need to use sudo (for OSX, *nix, BSD etc) or run your command shell as Administrator (for Windows) to do this.  
+*Note:* You can check the success by running `bower -v`. Should get the version code.
+
+**Grunt** is the Javascript task runner, which would automate the boring things like compiling SASS, building the app and updating your browser window when you save the code. It can also be installed with npm (again, globally):
+
+```npm install -g grunt-cli
 ```
 
-**Ruby and Ruby Gems** are needed for building Vizabi. Here you can find tutorial to install *Ruby* and *Rubygems*:
+*Note:* Now, if you type `grunt` it will return `grunt-cli: The grunt command line interface. (v0.1.13)` and complain that there is no Gruntfile. That's correct.
 
-* [Install Ruby] (https://www.ruby-lang.org/en/installation/)
-* [Install Rubygems] (https://rubygems.org/pages/download)
+**Ruby and Ruby Gems** are needed for using SASS (see later). Ruby is the language and Ruby Gems is the package manager for it
 
-**SASS**
+* Install Ruby, [easy way](http://rubyinstaller.org/downloads/) or [fancy way](https://www.ruby-lang.org/en/installation/) 
+	* Watch out! The newest versions may be unstable. Pick Ruby 1.9.3-p545 to be on the safe side
+	* Make sure you check "Add Ruby executables to the path"  
+	.<img src="http://angieskazka.github.io/quickstart-images/22.PNG" alt="" style="width: 300px; border: 1px solid lightgrey"/>
 
-```sh
-sudo gem install sass
+* [Install Rubygems](https://rubygems.org/pages/download)
+	* download zip, unpack, run setup.rb, wait untill the command line window prints many lines and disappears
+
+**SASS** adds superpowers to CSS: variables, nesting, importing and [more](http://sass-lang.com/guide). You install SASS using Rubygems. Restart your command line window (since you have just installed Ruby and it needs to get visible) and run:
+
+```gem install sass
 ```
 
-Now that you have all Vizabi's dependencies in place, you can install Vizabi.
+*Note:* You can check the success by running `sass -v`. Should get the version code.
 
 
-
-####Installing
-Go to Vizabi directory and run the following commands in the terminal:
+####Setting up
+Now that you have all Vizabi's dependencies in place, you can set up Vizabi.
+Go to Vizabi directory, where you have cloned it earlier and run the following commands in the terminal:
 
 ```sh
 npm install
 bower install
 ```
-
 
 *Note*: You may need to run ```npm install``` with *sudo*.
 
@@ -57,7 +70,7 @@ bower install
 ####Running and Developing
 We use grunt to build Vizabi. You can run Vizabi for Development or Production: ```grunt [dev|build]```.
 
-In order to run the project in development mode, type the following:
+In order to run the project in development mode, go to Vizabi folder in your command line and type the following:
 ```sh
 grunt dev
 ```
