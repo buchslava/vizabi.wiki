@@ -15,7 +15,8 @@ I you don't know what these lines mean then install GitHub client [for Windows](
 <img src="http://angieskazka.github.io/quickstart-images/12.PNG" alt="" height="100"/>
 
 ####Dependencies
-Vizabi depends on [Node](http://nodejs.org/), [Bower](https://github.com/bower/bower), [Grunt](https://github.com/gruntjs/grunt), and [SASS](http://sass-lang.com/). *SASS depends on [Ruby](https://www.ruby-lang.org/) and [RubyGems](https://rubygems.org/pages/download).*  
+Vizabi depends on [Node](http://nodejs.org/), [Bower](https://github.com/bower/bower), [Grunt](https://github.com/gruntjs/grunt), and [SASS](http://sass-lang.com/). 
+*SASS depends on [Ruby](https://www.ruby-lang.org/) and [RubyGems](https://rubygems.org/pages/download).*  
 All dependencies together take around 100 MB of disk space.
 
 **Node** is a platform for building network applications. [Install it](http://nodejs.org/) first. When done you will be able to use the included Node Package Manager to install Bower and Grunt. You can verify the installation by opening command line (in any folder) and checking the version, like this:
