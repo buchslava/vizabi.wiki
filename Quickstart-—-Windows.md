@@ -1,4 +1,4 @@
-*Note*: You can watch the screencast on [How to Get Started with Vizabi] (http://vimeo.com/107568568).
+*Note*: You can watch the screencast on [How to Get Started with Vizabi (performed on Linux)] (http://vimeo.com/107568568).
 
 ####Cloning
 In order to run vizabi locally, clone it:
@@ -37,17 +37,19 @@ npm install -g bower
 npm install -g grunt-cli
 ```
 
+*Note:* You may need to use sudo (for OSX, nix, BSD etc) or run your command shell as Admin (for Windows).  
 *Note:* Now, if you type `grunt` it will return `grunt-cli: The grunt command line interface. (v0.1.13)` and complain that there is no Gruntfile. That's correct.
 
 **Ruby and Ruby Gems** are needed for using SASS (see later). Ruby is the language and Ruby Gems is the package manager for it
 
-* Install Ruby, [easy way](http://rubyinstaller.org/downloads/) or [fancy way](https://www.ruby-lang.org/en/installation/) 
+* Install Ruby, [easy windows installer](http://rubyinstaller.org/downloads/) or [OSX, Linux and fancy Win installs](https://www.ruby-lang.org/en/installation/) 
 	* Watch out! The newest versions may be unstable. Pick Ruby 1.9.3-p545 to be on the safe side
-	* Make sure you check "Add Ruby executables to the path"  
+	* On Windows make sure you check "Add Ruby executables to the path"  
 	.<img src="http://angieskazka.github.io/quickstart-images/22.PNG" alt="" style="width: 300px; border: 1px solid lightgrey"/>
 
 * [Install Rubygems](https://rubygems.org/pages/download)
-	* download zip, unpack, run setup.rb, wait untill the command line window prints many lines and disappears
+	* Download zip file, unpack, run setup.rb, wait untill the command line window prints many lines and disappears
+	* You may need admin/root privilege
 
 **SASS** adds superpowers to CSS: variables, nesting, importing and [more](http://sass-lang.com/guide). You install SASS using Rubygems. Restart your command line window (since you have just installed Ruby and it needs to get visible) and run:
 
@@ -55,12 +57,13 @@ npm install -g grunt-cli
 gem install sass
 ```
 
+*Note:* This will install SASS globally and can be run from any folder
 *Note:* You can check the success by running `sass -v`. Should get the version code.
 
 
 ####Setting up
 Now that you have all Vizabi's dependencies in place, you can set up Vizabi.
-Go to Vizabi directory, where you have cloned it earlier and run the following commands in the terminal:
+Go to Vizabi directory, where you have cloned it earlier, and run the following commands in the terminal:
 
 ```sh
 npm install
