@@ -10,9 +10,9 @@ cd vizabi
 
 I you don't know what these lines mean then install [GitHub client for Windows](https://windows.github.com/). Then return to [Vizabi page on Github](https://github.com/Gapminder/vizabi/) and press `Clone in desktop` button to the left. The installed GitHub client should ask you where to put the files and then automatically proceed with cloning:  
 
-<img src="https://help.github.com/assets/images/help/repository/clone_in_mac.jpg" alt="" height="150"/>
-<img src="http://angieskazka.github.io/quickstart-images/11.png" alt="" height="150"/>
-<img src="http://angieskazka.github.io/quickstart-images/12.PNG" alt="" height="150"/>
+<img src="https://help.github.com/assets/images/help/repository/clone_in_mac.jpg" alt="" height="140"/>
+<img src="http://angieskazka.github.io/quickstart-images/11.png" alt="" height="140"/>
+<img src="http://angieskazka.github.io/quickstart-images/12.PNG" alt="" height="140"/>
 
 ####Dependencies
 Vizabi depends on [Node](http://nodejs.org/), [Bower](https://github.com/bower/bower), [Grunt](https://github.com/gruntjs/grunt), and [SASS](http://sass-lang.com/). *SASS depends on [Ruby](https://www.ruby-lang.org/) and [RubyGems](https://rubygems.org/pages/download).*  
