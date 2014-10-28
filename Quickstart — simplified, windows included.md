@@ -1,4 +1,4 @@
-*Note*: You can watch the screencast on [How to Get Started with Vizabi (performed on Linux)] (http://vimeo.com/107568568).
+*Note*: You can watch the screencast on [How to Get Started with Vizabi](http://vimeo.com/107568568) (performed on Linux).
 
 ####Cloning
 In order to run vizabi locally, clone it:
