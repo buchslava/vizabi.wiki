@@ -8,7 +8,7 @@ git clone https://github.com/Gapminder/vizabi
 cd vizabi
 ```
 
-I you don't know what these lines mean then install GitHub client [for Windows](https://windows.github.com/), [for Mac](https://mac.github.com/). Then return to [Vizabi page on Github](https://github.com/Gapminder/vizabi/) and press `Clone in desktop` button to the left. The installed GitHub client should ask you where to put the files and then automatically proceed with cloning:  
+I you don't know what these lines mean then install GitHub client [for Windows](https://windows.github.com/) or [for Mac](https://mac.github.com/). Then return to [Vizabi page on Github](https://github.com/Gapminder/vizabi/) and press `Clone in desktop` button to the left. The installed GitHub client should ask you where to put the files and then automatically proceed with cloning:  
 
 <img src="https://help.github.com/assets/images/help/repository/clone_in_mac.jpg" alt="" height="100"/>
 <img src="http://angieskazka.github.io/quickstart-images/11.png" alt="" height="100"/>
@@ -19,7 +19,7 @@ Vizabi depends on [Node](http://nodejs.org/), [Bower](https://github.com/bower/b
 *SASS depends on [Ruby](https://www.ruby-lang.org/) and [RubyGems](https://rubygems.org/pages/download).*  
 All dependencies together take around 100 MB of disk space.
 
-**Node** is a platform for building network applications. [Install it](http://nodejs.org/) first. When done you will be able to use the included Node Package Manager to install Bower and Grunt. You can verify the installation by opening command line (in any folder) and checking the version, like this:
+**Node** is a platform for building network applications. [Install it](http://nodejs.org/) first. When done you will be able to use the included Node Package Manager (npm) to install Bower and Grunt. You can verify the installation by opening command line (in any folder) and checking the version, like this:
   
 <img src="http://angieskazka.github.io/quickstart-images/21.PNG" alt="" style="width: 400px; border: 1px solid lightgrey"/>
 
