@@ -1,5 +1,5 @@
+*Note*: This guide explains how you set up your environment to develop Vizabi. If you just want to use Vizabi, skip this chapter and [move on](https://github.com/Gapminder/vizabi/wiki/How-to-use-Vizabi)  
 *Note*: You can watch the screencast on [How to Get Started with Vizabi](http://vimeo.com/107568568) (performed on Linux).  
-*Note*: This guide explains how you set up your environment to develop Vizabi. If you just want to use Vizabi, skip this chapter and [move on](https://github.com/Gapminder/vizabi/wiki/How-to-use-Vizabi)
 
 
 ####Cloning
