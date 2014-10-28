@@ -19,7 +19,7 @@ I you don't know what these lines mean then install GitHub client [for Windows](
 
 ####Dependencies
 Vizabi depends on [Node](http://nodejs.org/), [Bower](https://github.com/bower/bower), [Grunt](https://github.com/gruntjs/grunt), and [SASS](http://sass-lang.com/).  
-*Bower depends on [mySysGit](http://git-scm.com/downloads)*
+*Bower depends on [mySysGit](http://git-scm.com/downloads)*  
 *SASS depends on [Ruby](https://www.ruby-lang.org/) and [RubyGems](https://rubygems.org/pages/download).*  
 All dependencies together take around 100 MB of disk space.
 
