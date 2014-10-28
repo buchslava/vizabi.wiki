@@ -24,15 +24,17 @@ All dependencies together take around 100 MB of disk space.
 
 **Bower** is a package manager that will sort out all the libraries that are needed for vizabi. Type in the command line (again, in any folder, since the key -g means global installation):
 
-``` npm install -g bower
+```sh
+npm install -g bower
 ```
 
-*Note:* You may need to use sudo (for OSX, *nix, BSD etc) or run your command shell as Administrator (for Windows) to do this.  
+*Note:* You may need to use sudo (for OSX, nix, BSD etc) or run your command shell as Administrator (for Windows) to do this.  
 *Note:* You can check the success by running `bower -v`. Should get the version code.
 
 **Grunt** is the Javascript task runner, which would automate the boring things like compiling SASS, building the app and updating your browser window when you save the code. It can also be installed with npm (again, globally):
 
-```npm install -g grunt-cli
+```sh
+npm install -g grunt-cli
 ```
 
 *Note:* Now, if you type `grunt` it will return `grunt-cli: The grunt command line interface. (v0.1.13)` and complain that there is no Gruntfile. That's correct.
@@ -49,7 +51,8 @@ All dependencies together take around 100 MB of disk space.
 
 **SASS** adds superpowers to CSS: variables, nesting, importing and [more](http://sass-lang.com/guide). You install SASS using Rubygems. Restart your command line window (since you have just installed Ruby and it needs to get visible) and run:
 
-```gem install sass
+```sh
+gem install sass
 ```
 
 *Note:* You can check the success by running `sass -v`. Should get the version code.
