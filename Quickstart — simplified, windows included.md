@@ -16,6 +16,7 @@ I you don't know what these lines mean then install GitHub client [for Windows](
 
 ####Dependencies
 Vizabi depends on [Node](http://nodejs.org/), [Bower](https://github.com/bower/bower), [Grunt](https://github.com/gruntjs/grunt), and [SASS](http://sass-lang.com/).  
+*Bower depends on [mySysGit](http://git-scm.com/downloads)*
 *SASS depends on [Ruby](https://www.ruby-lang.org/) and [RubyGems](https://rubygems.org/pages/download).*  
 All dependencies together take around 100 MB of disk space.
 
@@ -71,8 +72,13 @@ npm install
 bower install
 ```
 
-*Note*: You may need to run ```npm install``` with *sudo*.
-
+*Note:* You may need to run ```npm install``` with *sudo*.
+*Note:* Look what you got in the response. If you got "ENOGIT" error 
+```sh
+bower ENOGIT        git is not installed or not in the PATH
+```
+then you probably do not have mySysGit correctly installed and available from the PATH. While installing or reinstalling on Windows check that you choose `Use Git From Command Prompt`:
+<img src="http://angieskazka.github.io/quickstart-images/20.PNG" alt="" style="width: 300px; border: 1px solid lightgrey"/>
 
 ####Running and Developing
 We use grunt to build Vizabi. You can run Vizabi for Development or Production: ```grunt [dev|build]```.
