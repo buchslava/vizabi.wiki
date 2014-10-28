@@ -72,12 +72,13 @@ npm install
 bower install
 ```
 
-*Note:* You may need to run ```npm install``` with *sudo*.
+*Note:* You may need to run ```npm install``` with *sudo*.  
 *Note:* Look what you got in the response. If you got "ENOGIT" error 
 ```sh
 bower ENOGIT        git is not installed or not in the PATH
 ```
-then you probably do not have mySysGit correctly installed and available from the PATH. While installing or reinstalling on Windows check that you choose `Use Git From Command Prompt`:
+Then install (or reinstall) [mySysGit](http://git-scm.com/downloads). While doing that on Windows check that you choose `Use Git From Command Prompt`:
+
 <img src="http://angieskazka.github.io/quickstart-images/20.PNG" alt="" style="width: 300px; border: 1px solid lightgrey"/>
 
 ####Running and Developing
