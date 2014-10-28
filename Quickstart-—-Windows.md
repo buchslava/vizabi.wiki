@@ -8,7 +8,7 @@ git clone https://github.com/Gapminder/vizabi
 cd vizabi
 ```
 
-I you don't know what these lines mean then install [GitHub client for Windows](https://windows.github.com/). Then return to [Vizabi page on Github](https://github.com/Gapminder/vizabi/) and press `Clone in desktop` button to the left. The installed GitHub client should ask you where to put the files and then automatically proceed with cloning:  
+I you don't know what these lines mean then install GitHub client [for Windows](https://windows.github.com/), [for Mac](https://mac.github.com/). Then return to [Vizabi page on Github](https://github.com/Gapminder/vizabi/) and press `Clone in desktop` button to the left. The installed GitHub client should ask you where to put the files and then automatically proceed with cloning:  
 
 <img src="https://help.github.com/assets/images/help/repository/clone_in_mac.jpg" alt="" height="110"/>
 <img src="http://angieskazka.github.io/quickstart-images/11.png" alt="" height="110"/>
