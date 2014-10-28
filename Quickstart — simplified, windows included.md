@@ -58,7 +58,7 @@ npm install -g grunt-cli
 gem install sass
 ```
 
-*Note:* This will install SASS globally and can be run from any folder
+*Note:* This will install SASS globally and can be run from any folder  
 *Note:* You can check the success by running `sass -v`. Should get the version code.
 
 
