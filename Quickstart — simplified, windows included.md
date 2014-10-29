@@ -25,7 +25,7 @@ All dependencies together take around 100 MB of disk space.
 
 **Node** is a platform for building network applications. [Install it](http://nodejs.org/) first. When done you will be able to use the included Node Package Manager (npm) to install Bower and Grunt. You can verify the installation by opening command prompt (in any folder) and checking the version, like this:
   
-<img src="http://angieskazka.github.io/quickstart-images/21.PNG" alt="" style="width: 400px; border: 1px solid lightgrey"/>
+<img src="http://angieskazka.github.io/quickstart-images/21.PNG" alt=""/>
 
 **Bower** is a package manager that will sort out all the libraries that are needed for vizabi. Type in the command prompt (again, in any folder, since the key -g means global installation):
 
@@ -50,7 +50,7 @@ npm install -g grunt-cli
 * Install Ruby, [easy windows installer](http://rubyinstaller.org/downloads/) or [OSX, Linux and fancy Win installs](https://www.ruby-lang.org/en/installation/) 
 	* Watch out! The newest versions may be unstable. Pick Ruby 1.9.3-p545 to be on the safe side
 	* On Windows make sure you check "Add Ruby executables to the path"  
-	.<img src="http://angieskazka.github.io/quickstart-images/22.PNG" alt="" style="width: 300px; border: 1px solid lightgrey"/>
+	.<img src="http://angieskazka.github.io/quickstart-images/22.PNG" alt=""/>
 
 * Install Rubygems
 	* [Download zip file](https://rubygems.org/pages/download), unpack, run setup.rb, wait untill the command prompt window prints many lines and disappears
@@ -101,7 +101,7 @@ bower ENOGIT        git is not installed or not in the PATH
 ```
 Then install (or reinstall) [mySysGit](http://git-scm.com/downloads). While doing that on Windows check that you choose `Use Git From Command Prompt`:
 
-<img src="http://angieskazka.github.io/quickstart-images/20.PNG" alt="" style="width: 300px; border: 1px solid lightgrey"/>
+<img src="http://angieskazka.github.io/quickstart-images/20.PNG" alt="" width="350"/>
 
 When done, restart the command prompt for changes to take effect and run again `bower install`. If you still get errors, check that your internet connection is not disturbed by proxies, firewalls and such.
 
