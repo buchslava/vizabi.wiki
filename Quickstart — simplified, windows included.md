@@ -84,6 +84,8 @@ Then install (or reinstall) [mySysGit](http://git-scm.com/downloads). While doin
 
 <img src="http://angieskazka.github.io/quickstart-images/20.PNG" alt="" style="width: 300px; border: 1px solid lightgrey"/>
 
+When done, restart the common line for changes to take action and run again `bower install`. If you still get errors, check that your internet connection is not disturbed by proxies, firewalls and such.
+
 ####Running and Developing
 We use grunt to build Vizabi. You can run Vizabi for Development or Production: ```grunt [dev|build]```.
 
