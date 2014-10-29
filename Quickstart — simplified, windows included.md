@@ -20,7 +20,7 @@ I you don't know what these lines mean then install GitHub client [for Windows](
 ####System requirements:
 * All dependencies together take around 500 MB of disk space, Vizabi itself is ~150 MB.
 * Any code editor of your preference, a modern web browser with developer tools.
-* Windows, Mac, Linux
+* Windows or Mac or Linux
 
 ####Dependencies
 Vizabi depends on [Node+npm](http://nodejs.org/), [Bower](https://github.com/bower/bower), [Grunt](https://github.com/gruntjs/grunt), and [SASS](http://sass-lang.com/).  
