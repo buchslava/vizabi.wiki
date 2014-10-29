@@ -45,7 +45,7 @@ npm install -g bower
 npm install -g grunt-cli
 ```
 
-*Note:* You may need admin/root privilege
+*Note:* You may need admin/root privilege  
 *Note:* Now, if you type `grunt` it will return `grunt-cli: The grunt command prompt interface. (v0.1.13)` and complain that there is no Gruntfile. That's correct.
 
 **Ruby and Ruby Gems** are needed for using SASS (see later). Ruby is the language and Ruby Gems is the package manager for it
