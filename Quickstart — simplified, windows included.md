@@ -70,7 +70,7 @@ gem install sass
 
 
 ####Setting up
-Now that you have all Vizabi's dependencies in place, you can set up Vizabi.
+Now that you have all the dependencies in place, you can set up Vizabi.
 Go to Vizabi directory, where you have cloned it earlier, and run the following commands in the terminal:
 
 ```sh
@@ -106,7 +106,7 @@ Then install (or reinstall) [mySysGit](http://git-scm.com/downloads). While doin
 
 <img src="http://angieskazka.github.io/quickstart-images/20.PNG" alt="" width="350"/>
 
-When done, restart the command prompt for changes to take effect and run again `bower install`. If you still get errors, check that your internet connection is not disturbed by proxies, firewalls and such.
+When done, restart the command prompt for changes to take effect and run again `bower install` in Vizabi folder. If you still get errors, check that your internet connection is not disturbed by proxies, firewalls and such.
 
 ***
 
