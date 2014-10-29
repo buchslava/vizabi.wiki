@@ -23,11 +23,11 @@ Vizabi depends on [Node](http://nodejs.org/), [Bower](https://github.com/bower/b
 *SASS depends on [Ruby](https://www.ruby-lang.org/) and [RubyGems](https://rubygems.org/pages/download).*  
 All dependencies together take around 100 MB of disk space.
 
-**Node** is a platform for building network applications. [Install it](http://nodejs.org/) first. When done you will be able to use the included Node Package Manager (npm) to install Bower and Grunt. You can verify the installation by opening command line (in any folder) and checking the version, like this:
+**Node** is a platform for building network applications. [Install it](http://nodejs.org/) first. When done you will be able to use the included Node Package Manager (npm) to install Bower and Grunt. You can verify the installation by opening command prompt (in any folder) and checking the version, like this:
   
 <img src="http://angieskazka.github.io/quickstart-images/21.PNG" alt="" style="width: 400px; border: 1px solid lightgrey"/>
 
-**Bower** is a package manager that will sort out all the libraries that are needed for vizabi. Type in the command line (again, in any folder, since the key -g means global installation):
+**Bower** is a package manager that will sort out all the libraries that are needed for vizabi. Type in the command prompt (again, in any folder, since the key -g means global installation):
 
 ```sh
 npm install -g bower
@@ -43,7 +43,7 @@ npm install -g grunt-cli
 ```
 
 *Note:* You may need to use sudo (for OSX, nix, BSD etc) or run your command shell as Admin (for Windows).  
-*Note:* Now, if you type `grunt` it will return `grunt-cli: The grunt command line interface. (v0.1.13)` and complain that there is no Gruntfile. That's correct.
+*Note:* Now, if you type `grunt` it will return `grunt-cli: The grunt command prompt interface. (v0.1.13)` and complain that there is no Gruntfile. That's correct.
 
 **Ruby and Ruby Gems** are needed for using SASS (see later). Ruby is the language and Ruby Gems is the package manager for it
 
@@ -52,11 +52,11 @@ npm install -g grunt-cli
 	* On Windows make sure you check "Add Ruby executables to the path"  
 	.<img src="http://angieskazka.github.io/quickstart-images/22.PNG" alt="" style="width: 300px; border: 1px solid lightgrey"/>
 
-* [Install Rubygems](https://rubygems.org/pages/download)
-	* Download zip file, unpack, run setup.rb, wait untill the command line window prints many lines and disappears
+* Install Rubygems
+	* [Download zip file](https://rubygems.org/pages/download), unpack, run setup.rb, wait untill the command prompt window prints many lines and disappears
 	* You may need admin/root privilege
 
-**SASS** adds superpowers to CSS: variables, nesting, importing and [more](http://sass-lang.com/guide). You install SASS using Rubygems. Restart your command line window (since you have just installed Ruby and it needs to get visible) and run:
+**SASS** adds superpowers to CSS: variables, nesting, importing and [more](http://sass-lang.com/guide). You install SASS using Rubygems. Restart your command prompt window (since you have just installed Ruby and it needs to get visible) and run:
 
 ```sh
 gem install sass
@@ -81,7 +81,7 @@ bower install
 ####Running and Developing
 We use grunt to build Vizabi. You can run Vizabi for Development or Production: ```grunt [dev|build]```.
 
-In order to run the project in development mode, go to Vizabi folder in your command line and type the following:
+In order to run the project in development mode, go to Vizabi folder in your command prompt and type the following:
 ```sh
 grunt dev
 ```
@@ -103,7 +103,7 @@ Then install (or reinstall) [mySysGit](http://git-scm.com/downloads). While doin
 
 <img src="http://angieskazka.github.io/quickstart-images/20.PNG" alt="" style="width: 300px; border: 1px solid lightgrey"/>
 
-When done, restart the common line for changes to take action and run again `bower install`. If you still get errors, check that your internet connection is not disturbed by proxies, firewalls and such.
+When done, restart the command prompt for changes to take effect and run again `bower install`. If you still get errors, check that your internet connection is not disturbed by proxies, firewalls and such.
 
 ***
 
