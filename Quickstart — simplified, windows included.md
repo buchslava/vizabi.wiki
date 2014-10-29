@@ -95,9 +95,7 @@ grunt build
 You can find the build output under ```dist/```.
 
 ####Troubleshooting
-When doing `bower install`:
-
-If you got "ENOGIT" error, see [troubleshooting section](https://github.com/Gapminder/vizabi/wiki/Quickstart-%E2%80%94-simplified,-windows-included#running-and-developing)
+When doing `bower install`, if you got "ENOGIT" error
 ```sh
 bower ENOGIT        git is not installed or not in the PATH
 ```
