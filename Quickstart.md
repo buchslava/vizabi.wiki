@@ -47,7 +47,7 @@ cd vizabi
 
 <img src="http://i.imgur.com/S1Bb7H5.png" width=400 height=700 align="middle">
 
-You will be prompt with a window asking your permission to launch yout Github GUI client. Allow the execution:
+You will be prompt with a window asking your permission to launch your Github GUI client. Allow the execution:
 
 
 <img src="http://i.imgur.com/fdZQXPV.png" alt="Commercial Photography" width=600 height=400 align="middle">
