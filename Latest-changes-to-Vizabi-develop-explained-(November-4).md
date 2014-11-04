@@ -144,6 +144,6 @@ see here https://github.com/Gapminder/vizabi/blob/develop/src/tools/_examples/ba
 # Other notes
 * Feel free to post issues
 * Feel free to share your experience with the changes
-* These changes do not include all improvements (specially not all that will happen soon in timeslider), but important ones
-* I might have forgotten things, but check the examples!!! All are up to date except for bubble-chart.
+* These changes do not include all improvements (specially not all that will happen soon in timeslider)
+* I might have forgotten to include things here, but check the examples!!! All are up to date except for bubble-chart. I will communicate if I find major things missing.
 * I hope you enjoy the changes and have an easy transition
