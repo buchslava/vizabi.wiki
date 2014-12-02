@@ -1,4 +1,16 @@
-A few changes to Vizabi develop branch today are important to note. Here are a few things that you should know before merging!
+#Contents
+
+1. [Let's hook things up](https://github.com/Gapminder/vizabi/wiki/Latest-changes-to-develop-explained:-Dec-2nd#1-lets-hook-things-up)
+2. [Types of hooks](https://github.com/Gapminder/vizabi/wiki/Latest-changes-to-develop-explained:-Dec-2nd#2-types-of-hooks)
+3. [Entities](https://github.com/Gapminder/vizabi/wiki/Latest-changes-to-develop-explained:-Dec-2nd#3-entities)
+4. [Data queries got simpler and local](https://github.com/Gapminder/vizabi/wiki/Latest-changes-to-develop-explained:-Dec-2nd#4-data-queries-got-simpler-and-local)
+5. [Expecting Models](https://github.com/Gapminder/vizabi/wiki/Latest-changes-to-develop-explained:-Dec-2nd#5-thats-not-all-expecting-models)
+6. [Main methods renamed](https://github.com/Gapminder/vizabi/wiki/Latest-changes-to-develop-explained:-Dec-2nd#6-renaming-main-methods)
+7. [Understanding the available events](https://github.com/Gapminder/vizabi/wiki/Latest-changes-to-develop-explained:-Dec-2nd#7-understanding-the-available-events)
+8. [Quick summary](https://github.com/Gapminder/vizabi/wiki/Latest-changes-to-develop-explained:-Dec-2nd#8-quick-summary)
+9. [Call for action](https://github.com/Gapminder/vizabi/wiki/Latest-changes-to-develop-explained:-Dec-2nd#9-call-for-action)
+
+**A few changes to Vizabi develop branch today are important to note. Here are a few things that you should know before merging!**
 
 ##1. Let's hook things up
 
