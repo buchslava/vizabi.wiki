@@ -24,7 +24,7 @@ Connecting a piece of information to a model may be extremely powerful and lead 
 
 In this example, you can **change which piece of information will be used** for the `axis_x`, `axis_y`, `color`, `size` and `label`. If you missed that, go back and check it out again :) That makes this bubble chart extremely reusable and powerful because if we have a database with many indicators and properties, we can have an enoumous number of possible visualizations and we can dissect the dataset in many different ways.
 
-*For that to happen, we had to dig into some core concepts and change a few things. It's what we'll call **data hooks**. Let's look at them.*
+*For that to happen, we had to dig into some core concepts and change a few things. It's what we'll call _data hooks_. Let's look at them.*
 
 ### The state shows the hooks
 
@@ -302,10 +302,10 @@ this.components = [{
 }]
 ```
 
-This was OK, **but there were a few problems** (as noted here):
+This was OK, **but there were a few problems**:
 
 1. We could never change the names
-2. We could not have two models of the same type/name (issue [ISSUE])
+2. We could not have two models of the same type being passed to a component ([issue #40](https://github.com/Gapminder/vizabi/issues/40))
 
 **So, instead**, each component now **expects** certain models in order, and gives them the name it wants. Look at how a component could be expecting its model to look like:
 
@@ -329,7 +329,7 @@ this.components = [{
 }]
 ```
 
-The component would receive `data`, `state.time`, `state.time_overlay` and `state.block`, but inside the component, they would have the names `myData`, `time`, `time2` and `block` and can be accessed normally using `this.model.myData`, `this.model.time` and `this.model.block`. **This prevents us from having to change component code if we change names**. And it also allows us to receive the same type of model or hook multiple times.
+The component would receive `data`, `state.time`, `state.time_overlay` and `state.lines`, but inside the component, they would have the names `myData`, `time`, `time2` and `lines` and can be accessed normally using `this.model.myData`, `this.model.time`, `this.model.time2` and `this.model.lines`. **This prevents us from having to change component code if we change names**. And it also allows us to receive the same type of model or hook multiple times.
 
 ##6. Renaming main methods
 
@@ -343,7 +343,7 @@ See example [here](https://github.com/Gapminder/vizabi/blob/develop/src/componen
 
 ###An alternative way of developing:
 
-As pointed out by [this issue](https://github.com/Gapminder/vizabi/issues/32), you can also listen directly to events. You could use something like this:
+As pointed out by [this issue #32](https://github.com/Gapminder/vizabi/issues/32), you can also listen directly to events. You could use something like this:
 
 ```javascript
 //model event
@@ -357,7 +357,8 @@ this.on("resize", function() {
 });
 ```
 
-[Check example here:](https://github.com/Gapminder/vizabi/blob/feature/data-hooks/src/components/_examples/bubble-chart/bubble-chart.js#L55)
+[Check example here](https://github.com/Gapminder/vizabi/blob/feature/data-hooks/src/components/_examples/bubble-chart/bubble-chart.js#L55)
+
 You can also get the event that triggered the change by using an argument:
 
 ```javascript
@@ -444,11 +445,11 @@ this.model.time.on({
 
 
 ### Debugging events
-If you want, you can debug which events are being triggered or bound by turning _debugEvents on a model or component: 
+If you want, you can debug which events are being triggered or bound by turning `_debugEvents` on a model or component: 
 
 ```javascript
 init: function(...) {
-	this._debugEvents = true;
+	this._debugEvents = true; //possible values: true, false, "bind", "trigger"
 }
 ```
 
