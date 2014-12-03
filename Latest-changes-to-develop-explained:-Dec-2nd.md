@@ -26,6 +26,7 @@ In this example, you can **change which piece of information will be used** for 
 
 *For that to happen, we had to dig into some core concepts and change a few things. It's what we'll call _data hooks_. Let's look at them.*
 
+[Check out another example](http://static.gapminder.org/vizabi/develop/preview_pages/_examples/pop-slider.html)
 ### The state shows the hooks
 
 The state object in vizabi `options` may look like this now:
