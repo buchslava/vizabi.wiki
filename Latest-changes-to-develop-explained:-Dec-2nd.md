@@ -453,6 +453,8 @@ init: function(...) {
 }
 ```
 
+This will print them in the console. `"bind"` will only print when binding and `"trigger"` only the ones being triggered. `true` will print both.
+
 ##8. Quick Summary
 
 * Hooks (special type of model "hooked" to data) are in place
