@@ -18,15 +18,15 @@ Connecting a piece of information to a model may be extremely powerful and lead 
 
 **Before explaining them further, let me show you something cool using an example:**
 
-[Click to see the bubble chart with hooks](http://static.gapminder.org/vizabi/develop/preview_pages/_examples/bubble-chart.html)
+[Click to see the bubble chart with hooks](http://static.gapminder.org/vizabi/data-hooks/preview_pages/_examples/bubble-chart.html)
 
-[![Bubble Hooks](http://oi59.tinypic.com/w0qgqe.jpg)](http://static.gapminder.org/vizabi/develop/preview_pages/_examples/bubble-chart.html)
+[![Bubble Hooks](http://oi59.tinypic.com/w0qgqe.jpg)](http://static.gapminder.org/vizabi/data-hooks/preview_pages/_examples/bubble-chart.html)
 
 In this example, you can **change which piece of information will be used** for the `axis_x`, `axis_y`, `color`, `size` and `label`. If you missed that, go back and check it out again :) That makes this bubble chart extremely reusable and powerful because if we have a database with many indicators and properties, we can have an enoumous number of possible visualizations and we can dissect the dataset in many different ways.
 
 *For that to happen, we had to dig into some core concepts and change a few things. It's what we'll call _data hooks_. Let's look at them.*
 
-[Check out another example](http://static.gapminder.org/vizabi/develop/preview_pages/_examples/pop-slider.html)
+[Check out another example](http://static.gapminder.org/vizabi/data-hooks/preview_pages/_examples/pop-slider.html)
 ### The state shows the hooks
 
 The state object in vizabi `options` may look like this now:
@@ -217,7 +217,7 @@ var options = {
 }
 ```
 
-The most important feature we should notice is that the dimension `geo` is not hardcoded as a key, like it used to be. So it is flexible enough to show something else other than geographic locations. It could show, for instance, "companies" if we wanted to show data for companies. In fact, [there is a very fictional example here](http://static.gapminder.org/vizabi/develop/preview_pages/_examples/company-bubbles.html).
+The most important feature we should notice is that the dimension `geo` is not hardcoded as a key, like it used to be. So it is flexible enough to show something else other than geographic locations. It could show, for instance, "companies" if we wanted to show data for companies. In fact, [there is a very fictional example here](http://static.gapminder.org/vizabi/data-hooks/preview_pages/_examples/company-bubbles.html).
 
 ##4. Data queries got simpler and local
 
