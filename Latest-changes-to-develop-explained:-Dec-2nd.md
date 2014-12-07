@@ -476,7 +476,7 @@ Also, there are other important things we need to do in general:
 * Update official documentation (this doesn't page count!)
 * Bubble chart (example) is quite hacked because we kept changing it quickly to showcase things, and it's an important one, we need to clean it up and start with features
 * Improve preview page, including "SET STATE" and the ability to share links: [[issue #24](https://github.com/Gapminder/vizabi/issues/24)]
-* Bring any broken examples back
+* Bring any broken examples back (Angie: [mountain chart done](http://static.gapminder.org/vizabi/feature/mountain-chart/preview_pages/_examples/mountain-chart.html))
 * ~~Update generator~~ *Update: [done!](https://github.com/Gapminder/generator-vizabi/commit/b8f6323831a4875da518eba88fc32c8e835e66bb)*
 * Basic Testing (UI [[issue #25](https://github.com/Gapminder/vizabi/issues/25)] and unit as well)
 
