@@ -337,7 +337,7 @@ The component would receive `data`, `state.time`, `state.time_overlay` and `stat
 The main methods we work with when developing tools and components are `postRender`, `update` and `resize`. `postRender` was originally called that because it came after rendering the template (in `component.js`), but that became confusing. So now these are the new proposed names for these methods:
 
 * `domReady`: called only once, when the template is ready - *primarily used for selection of elements in the template and basic initializations that need to wait for the template to be executed*
-* `dataReady`: called everytime the model changes - *primarily used for data-related operations*
+* `modelReady`: called everytime the model changes - *primarily used for data-related operations*
 * `resize`: called everytime the size changes - *primarily used for size-related operations*
 
 See example [here](https://github.com/Gapminder/vizabi/blob/develop/src/components/_examples/indicator-display/indicator-display.js#L30)
