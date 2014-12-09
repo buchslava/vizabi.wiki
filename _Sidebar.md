@@ -18,3 +18,4 @@
 * [Step by Step Guide on How to Create a Vizabi Tool](https://github.com/Gapminder/vizabi/wiki/Step-by-Step-Guide-on-How-to-Build-a-new-Vizabi-Tool)
 * [Contribute to Vizabi] (https://github.com/Gapminder/vizabi/wiki/Contribute-to-Vizabi)
 * [Quickstart for Windows Developer] (https://github.com/Gapminder/vizabi/wiki/Quickstart-for-Windows-Developers)
+* [Vizabi Components: Complete List] (https://github.com/Gapminder/vizabi/wiki/Vizabi-Components)
