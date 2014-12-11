@@ -187,7 +187,7 @@ Like models, you can give them the name you want. But if you want to use certain
 ### What are these hooks hooked to?
 Hooks generally hook to the "closest" `data`, `entities`, `time` and `language` models. It's not general use to hook it to something else, *but it can be done and it is supported*. Talk to me if you need that feature and I can explain it and we can document it better somewhere.
 
-* *example use case: if you need one hook to be hooked to one data source, and another hook to be hooked to a different data source, and both need to be at the same scope. Example here: [LINK]*
+* *example use case: if you need one hook to be hooked to one data source, and another hook to be hooked to a different data source, and both need to be at the same scope.*
 
 
 ##3. Entities
