@@ -7,8 +7,6 @@
   * [The state](https://github.com/Gapminder/vizabi/wiki/How-to-use-Vizabi#the-state)
   * [Basic template](https://github.com/Gapminder/vizabi/wiki/How-to-use-Vizabi#basic-template)
 * [Vizabi Options](https://github.com/Gapminder/vizabi/wiki/Vizabi-Options)
-  * [Options](https://github.com/Gapminder/vizabi/wiki/API-Overview#options)
-  * [Changing options in run-time](https://github.com/Gapminder/vizabi/wiki/API-Overview#changing-options-after-initialization)
 * [Base Modules](https://github.com/Gapminder/vizabi/wiki/Vizabi-Base-Modules)
 * [How to create a Vizabi tool](https://github.com/Gapminder/vizabi/wiki/How-to-create-a-Vizabi-tool)
 * [How to create a Vizabi component](https://github.com/Gapminder/vizabi/wiki/How-to-create-a-Vizabi-component)
