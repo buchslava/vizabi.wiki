@@ -19,7 +19,7 @@ var myTool = Tool.extend({
             this.components = [{
                 component: 'path-to-example-or-gapminder-folder/name-of-component',
                 placeholder: '.vzb-tool-palceholder', //Class selector with vzb prefix
-                model: ['state', 'data', 'language'], // Name models that you are going to use
+                model: ['model1', 'model2', ...], // Name models that you are going to use
             }, ...
             ];
 
