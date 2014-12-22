@@ -77,7 +77,7 @@ Tool-model is an extension of the [model](#model) specifically used within [tool
 ###Hooks
 Hooks are these models that connect to a piece of data and They have these special attributes ```use ``` and  ```value ```, which vizabi uses to understand what is being linked to what.
 
-####data
+####Data
 Data is an extension of [class](#class) modules that loads data by calling Vizabi data readers and performs basic query caching to avoid unnecessary reloading of the data that is already loaded.
 
 ####Util
