@@ -23,28 +23,27 @@ In order to ask for data for each ```state``` your visualization is in, you need
 
 
 
-
-
 ```js
 var query = [{
-             select: [
-                 'geo',
-                 'time',
-                 'geo.name',
-                 'geo.category', 
-                  this.model.getState("indicator")
-              ],
-              where: {
-                  geo: this.model.getState("show").geo,
-                 'geo.category': this.model.getState("show")['geo.category'],
-                  time: this.model.getState("timeRange")
-              }
+             "SELECT":[
+                 "geo",
+                 "geo.name",
+                 "time",
+                 "geo.region",
+                 "lex",
+                 "gdp",
+                 "pop"
+            ],
+            "WHERE":{
+                "geo":["world"],
+                "geo.category":["planet"],
+                "time":["1990-2012"]}}],
+            "language":"en"
+            }
 }];
 ```
 
-In this example, we are showing countries which are the ones from ```show``` attribute of state within the ```timeRange``` that was set in the state. You can see that getting attributes from the state is done via ```model```.
-
-
+In this example, we are selecting identifier, name and region of entities with ```world``` as their dimension and ```planet``` as their category which they have data from 1990 to 2012 for indicators ```lex```, ```gdp``` and ```pop```. In addition, as it can be seen, the response will come with English localized language texts.
 
 ***
 
