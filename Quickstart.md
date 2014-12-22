@@ -2,7 +2,7 @@
 
 *Note 2*: This guide explains how you set up your environment to develop Vizabi. If you just want to use Vizabi, skip this chapter and [move on](https://github.com/Gapminder/vizabi/wiki/How-to-use-Vizabi)
 
-*Note 3*: If you are on Windows platform, we highly recommend using [Cygwin](https://www.cygwin.com/). Cygwin is a large collection of GNU and Open Source tools which provide functionality similar to a Linux distribution on Windows. Cygwin makes your development more efficient with running terminal commands like in UNIX.
+*Note 3*: If you are on Windows platform, we highly recommend using [Cygwin](https://www.cygwin.com/). Cygwin is a large collection of GNU and Open Source tools which provide functionality similar to a Linux distribution on Windows. Cygwin makes your development more efficient with running terminal commands like in UNIX. If not, follow our [Quickstart for Windows Developers](https://github.com/Gapminder/vizabi/wiki/Quickstart-for-Windows-Developers).
 
 
 ####Dependencies
