@@ -6,7 +6,7 @@ In order to create a Vizabi component, follow these steps:
 
    *NOTE*: In case you would like to add an example tool, you should add the tool under ```_examples``` and in case   you are developing a tool for Gapminder foundation and according to the style and requirements defined by Gapminder,     you should create it under ```_gapminder```. 
 * Inside the folder create three files: ```my-component-name.js```, ```my-component-name.scss``` and ```my-component-name.html```. The JavaScript file will contain the module code and SASS files will embed the styling and template of your tool will be in the HTML page.
-* Code your component's Javascript module. You need to implement an ```init``` method in which you can call the init function of the module you are extending, namely components. Other methods that are to be used are ```postRender```, ```resize``` and ```update```:
+* Code your component's Javascript module. You need to implement an ```init``` method in which you can call the init function of the module you are extending, namely components. Other methods that are to be used are ```domReady```, ```resize``` and ```modelReady```:
 
 ```js
 var myComponent = Component.extend({
