@@ -13,5 +13,4 @@
 * [Data sources and querying](https://github.com/Gapminder/vizabi/wiki/Data-sources-and-querying)
 * [Step by Step Guide on How to Create a Vizabi Tool](https://github.com/Gapminder/vizabi/wiki/Step-by-Step-Guide-on-How-to-Build-a-new-Vizabi-Tool)
 * [Contribute to Vizabi] (https://github.com/Gapminder/vizabi/wiki/Contribute-to-Vizabi)
-
 * [Vizabi Components: Complete List] (https://github.com/Gapminder/vizabi/wiki/Vizabi-Components)
