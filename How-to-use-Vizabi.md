@@ -116,12 +116,12 @@ Event listeners such as ```bind``` or ```ready``` can be set in the options:
 
 ```js
 bind: {
-      'change:state': function(state) {
-           whenStateChanged();
-      },
-      'change:query': function(query) {
-          whenQueryChanged();
-      }
+          'ready': function() {
+              parseURL();
+          },
+          'change:state': function(evt, vals) {
+              showState(vals.state);
+          },
 }
 ```
 
