@@ -4,7 +4,7 @@ In order to create a Vizabi tool, follow these steps:
 
 * Create a folder called ```my-tool-name``` under ```tools/```.
 
-*NOTE*: In case you would like to add an example tool, you should add the tool under ```_examples``` and in case you are developing a tool for Gapminder foundation and according to the style and requirements defined by Gapminder, you should create it under ```_gapminder```. 
+   *NOTE*: In case you would like to add an example tool, you should add the tool under ```_examples``` and in case   you are developing a tool for Gapminder foundation and according to the style and requirements defined by Gapminder,     you should create it under ```_gapminder```. 
 * Inside the folder create three files: ```my-tool-name.js```, ```my-tool-name.scss``` and ```my-tool-name.html```. The JavaScript file will contain the module code and Sass files will embed the styling and template of your tool will be in the HTML page.
 * Code your tool's Javascript module. You need to implement an ```init``` method in which you can call the init function of the module you are extending, namely component. Also, you define a ```toolModelValidation``` (Follow the comment in the following code chunks) function that sets the rule for a valid model in your tool.
 
