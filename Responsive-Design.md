@@ -1,24 +1,26 @@
 ### Vizabi Profiles
 
-Vizabi supports three different profiles: small, medium and large. The small profile suits mobile devices, medium supports tablets and large is the desktop version. Vizabi adds one of those three classes to the ```container``` depending on the resolution (and upon resize, it updates the class). You can add size-specific behavior through **CSS** or **JavaScript**.  
+Vizabi supports three different profiles: ```small```, ```medium``` and ```large```. The ```small``` profile suits mobile devices, medium supports tablets and large supports the desktop browsers. Vizabi adds one of those three classes to the ```container``` depending on the resolution (and upon resize, it updates the class). You can add size-specific behavior through **CSS** or **JavaScript**. 
+
+*Note*: We highly recommend the usage of class selectors in CSS with ```vzb``` as its prefix when declaring CSS styles in your tool/component.  
 
 #### Responsive Design with CSS
 Changing styles via CSS is specifically useful when you want to change general CSS attributes such as ```font-size```, ```color```, ```width``` and ```height``` and etc depending on the size of the container. Here is an example on how to do it:
 
 ```css
-#my-component-or-tool {
+.vzb-my-component-or-tool {
     // default styles for component or tool
 }
 
 //responsiveness
 &.small{
-    #my-component-or-tool {
+    .vzb-component-or-tool {
        // style your tool or component for small resolution
     }
 }
 
 &.medium, &.large {
-    #my-component-or-tool {
+    .vzb-component-or-tool {
        // style your tool or component for medium and large resolution
     }
 }
