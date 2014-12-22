@@ -114,8 +114,13 @@ myVizabi.setOptions("#bubble-chart", newOption);
 ```
 
 
+###changing-options-after-initialization
 
-*Note: currently, only state and language options are supported in setOptions method*
+While tools accept options during their initialization phase, you can change them dynamically after that via ```setOptions``` method:
+
+```js
+myVizabi.setOptions(options);
+```
 
 ***
 
