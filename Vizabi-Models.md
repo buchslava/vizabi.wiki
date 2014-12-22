@@ -45,7 +45,7 @@ As discussed earlier, when adding components in a tool or a sub-component in a c
 
 ```js
 this.components = [{
-    component: '_gapminder/timeslider',
+    component: '_gapminder/a-gapminder-component',
     placeholder: '.vzb-tool-placeholder',
     model: ["data", "time", "time2", "state.time"]
 }];
