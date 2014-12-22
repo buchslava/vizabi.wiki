@@ -1,5 +1,6 @@
 * [Home](https://github.com/Gapminder/vizabi/wiki)
-* [Quickstart](https://github.com/Gapminder/vizabi/wiki/Quickstart)
+* [Quickstart for Mac & Linux](https://github.com/Gapminder/vizabi/wiki/Quickstart)
+* [Quickstart for Windows Developer] (https://github.com/Gapminder/vizabi/wiki/Quickstart-for-Windows-Developers)
 * [How to use Vizabi](https://github.com/Gapminder/vizabi/wiki/How-to-use-Vizabi)
 * [Vizabi Options](https://github.com/Gapminder/vizabi/wiki/Vizabi-Options)
 * [Base Modules](https://github.com/Gapminder/vizabi/wiki/Vizabi-Base-Modules)
@@ -12,5 +13,5 @@
 * [Data sources and querying](https://github.com/Gapminder/vizabi/wiki/Data-sources-and-querying)
 * [Step by Step Guide on How to Create a Vizabi Tool](https://github.com/Gapminder/vizabi/wiki/Step-by-Step-Guide-on-How-to-Build-a-new-Vizabi-Tool)
 * [Contribute to Vizabi] (https://github.com/Gapminder/vizabi/wiki/Contribute-to-Vizabi)
-* [Quickstart for Windows Developer] (https://github.com/Gapminder/vizabi/wiki/Quickstart-for-Windows-Developers)
+
 * [Vizabi Components: Complete List] (https://github.com/Gapminder/vizabi/wiki/Vizabi-Components)
