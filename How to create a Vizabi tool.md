@@ -3,8 +3,9 @@
 In order to create a Vizabi tool, follow these steps:
 
 * Create a folder called ```my-tool-name``` under ```tools/```.
+*NOTE*: In case you would like to add an example tool, you should add the tool under ```_examples``` and in case you are developing a tool for Gapminder foundation and according to the style and requirements defined by Gapminder, you should create it under ```_gapminder```. 
 * Inside the folder create three files: ```my-tool-name.js```, ```my-tool-name.scss``` and ```my-tool-name.html```. The JavaScript file will contain the module code and Sass files will embed the styling and template of your tool will be in the HTML page.
-* Code your tool's Javascript module. You need to impelement an ```init``` method in which you can call the init function of the module you are extending, namely component. In Vizabi queries are implemented at tool level, therefore you need to initialize the query in your tool module
+* Code your tool's Javascript module. You need to implement an ```init``` method in which you can call the init function of the module you are extending, namely component. In Vizabi queries are implemented at tool level, therefore you need to initialize the query in your tool module
 
 ```js
 var myTool = Tool.extend({
@@ -12,21 +13,23 @@ var myTool = Tool.extend({
             // initial parameters
             this.name = 'bar-chart';
             this.template = "tools/my-tool-name/my-tool-name";
-            this.placeholder = options.placeholder;
-            this.state = options.state;
 
             //add components here
-            this.addComponent('[component-name]', {
-                placeholder: '[component-place-holder-selector]'
-            });
+            this.components = [{
+                component: 'path-to-example-or-gapminder-folder/name-of-component',
+                placeholder: '.vzb-tool-palceholder', //Class selector with vzb prefix
+                model: ['state', 'data', 'language'], // Name models that you are going to use
+            }, ...
+            ];
+
             ...
 
             // this calls init method of the component
             this._super(parent, options);
         },
 
-        getQuery: function() {
-           // create query for fetching data here
+        toolModelValidation: function(model) {
+            // Define the validation model of your tool's model
         }
     });
 
@@ -35,13 +38,12 @@ var myTool = Tool.extend({
 * Code your HTML template to contain different divs for each component. The following template has a title and a tool in which ```time-slider``` and ```buttonlist``` sub-components exist:
 ```html
 <div class="<%- (name || "") %> vizabi-tool">
-	<div class="my-tool-title"></div>
-	<div class="my-tool-content">
-		<div class="my-tool-stage">
-			<div class="my-tool-viz"></div>
-			<div class="my-tool-subcomponent1"></div>
+	<div class="vzb-my-tool-title"></div>
+	<div class="vzb-my-tool-content">
+		<div class="vzb-my-tool-stage">
+			<div class="vzb-my-tool-buttonlist"></div>
+			<div class="vzb-my-tool-time-slider"></div>
 		</div>
-		<div class="my-tool-subcomponent2"></div>
 	</div>
 </div>
 ```
@@ -49,7 +51,7 @@ var myTool = Tool.extend({
 ```css
 @import '../_tool.scss';
 
-.bar-chart {
+.vzb-my-tool-title {
 	@extend .vizabi-tool;
 
 	/* import subcomponent styles */
