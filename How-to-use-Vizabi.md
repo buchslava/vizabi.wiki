@@ -26,14 +26,14 @@ Vizabi will render itself in a ```<div>``` of your choice. The initialization fo
 
 So you can create the ```bar-chart``` tool with the following code:
 ```html
-<div id="my-cool-bar-chart"></div>
+<div id="my-bar-chart"></div>
 <script>
-   var myBarChart = new Vizabi("bar-chart", "#my-cool-bar-chart", options);
+   var myBarChart = new Vizabi("bar-chart", "#my-bar-chart", options);
 </script>
 ```
 
 ####Options
-Vizabi receives an object with the visualization **options**. The options may contain the state, language, data and events.
+Vizabi receives an object with the visualization **options**. The options may contain the ```state```, ```language```, ```data```, ```model```, ```hooks``` or ```bind``` events.
 
 Example:
 ```js
@@ -41,32 +41,55 @@ var myBubbleChart = new Vizabi("bubble-chart", "#bubble-chart", {
    state: { ... },
    data: { ... },
    language: 'en',
-   bind: { ... },
-   ready: function() { ... }
+   time: {...},
+   hooks: {...},
+   bind: { ... }
 });
 ```
 
-The full list of options and further details is explained in the [API Overview](https://github.com/Gapminder/vizabi/wiki/API-Overview).
+The full list of ```options``` and further details is explained in the [API Overview](https://github.com/Gapminder/vizabi/wiki/API-Overview).
 
 
 #####State
 
-The **state** is one of the options object. It defines the data that will be fetched and displayed in the tool. Each tool may have some specific characteristics for their states, but in general, they look like the following example:
+The **state** is one of the options object. It defines different properties of the features that will be applied and displayed in the tool. Each tool may have some specific characteristics for their states, but in general, they look like the following example:
 
 ```js
 state: {
-    show: {
-          'geo': ['swe', 'nor','world'],
-          'geo.category': ['country', 'planet']
+    entities: {
+       show: {
+              dim: 'geo',
+              filter: {
+                  'geo.category': ['country'],
+                  'geo.region': ['*']
+              },
+              select: ['swe', 'nor', 'fin'],
+              hover: ['swe'],
+              entity_picker: {
+                 visible: true
+             }
+       },
     },
-    timeRange: ["2000-2009"],
-    time: 2007,
-    indicator: ['lex', 'gdp', 'pop'],
-    scale: ['linear', 'linear', 'linear']
+    scale: ['linear', 'linear', 'sqrt'],
+    unit: [1, 1000000000, 1000],
+    size: 50,
+    time: {
+                start: 1990,
+                end: 2012,
+                value: 1990,
+                step: 1,
+                speed: 300
+    },
+    row: {
+       label: {
+                  use: "property",
+                  value: "geo.name"
+      }
+   }
 }
 ```
 
-The example above dictates that Vizabi should show Sweden, Norway and Finland, between 2001 and 2009, with the initial displayed year being 2007, and fetch 3 indicators (lex, gdp and pop), all of which should be linearly scaled on the axis.
+The example above dictates that Vizabi should show Sweden, Norway and Finland, while Sweden is being hovered (extra hover-UI effects might be applied to it) between 2001 and 2009, with the years 1990-2012, and labels of the tool will be name of entities with 'geo' as their dimension (We will discuss dimensions, hooks such as labels and etc later in more details).  
 
 
 #####Language
