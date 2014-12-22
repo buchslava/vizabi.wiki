@@ -9,8 +9,9 @@ var myBubbleChart = new Vizabi("bubble-chart", "#bubble-chart", {
    state: { ... },
    data: { ... },
    language: 'en',
-   bind: { ... },
-   ready: function() { ... }
+   time: {...},
+   hooks: {...},
+   bind: { ... }
 });
 ```
 The Vizabi object contains a function called ```setOptions(<div selector>, <new options>)``` which allows you to change the options during run-time, after the tool has already been rendered. This might be specially useful if you want to set new configuration options based on external user interaction. Vizabi always overwrites the new options with the current ones:
@@ -45,49 +46,71 @@ myVizabi.setOptions("#bubble-chart", newOption);
 ####Example
 
 ```js
-options = {
-    state: {
-        show: {
-            'geo': ['swe', 'nor','world'],
-            'geo.category': ['country', 'planet']
-        },
-        timeRange: ["2000-2009"],
-        time: 2007,
-        indicator: ['lex', 'gdp', 'pop'],
-        scale: ['linear', 'linear', 'linear'],
-        unit: [1, 1000000, 1000]
-    },
-    data: {
-        reader: 'local-json',
-        path: '../../data-waffles/hello-world/{{LANGUAGE}}/response.json'
-    },
-    language: "en",
-    ui_strings: {
-        en: {
-            "title": "Table Title",
-            "timeslider/play": "Play",
-            "timeslider/pause": "Pause"
-        },
-        pt: {
-            "title": "Título da Tabela",
-            "timeslider/play": "Iniciar",
-            "timeslider/pause": "Parar"
-        }
-    },
+    var options = {
+        state: url.state || {
+            entities: {
+                show: {
+                    dim: 'geo',
+                    filter: {
+                        'geo.category': ['country'],
+                        'geo.region': ['*']
+                    }
+                },
+                select: ['swe', 'nor', 'fin', 'bra', 'usa', 'chn', 'jpn', 'zaf', 'ind', 'ago'],
+                hover: ['swe'],
+                entity_picker: {
+                    visible: true
+                }
+            },
+            scale: ['linear', 'linear', 'sqrt'],
+            unit: [1, 1000000000, 1000],
+            size: 50,
+            time: {
+                start: 1990,
+                end: 2012,
+                value: 1990,
+                step: 1,
+                speed: 300
+            },
 
-    bind: {
-        'change:state': function(state) {
-            showState(state);
-        },
-        'change:query': function(query) {
-            showQuery(query);
-        }
-    },
 
-    ready: function() {
-        console.log("Bubble Chart is ready!")
-    }
-}
+            row: {
+                label: {
+                    use: "property",
+                    value: "geo.name"
+                }
+            },
+        },
+
+
+        //data properties
+        data: {
+            reader: 'local-json',
+            path: '../../data-waffles/examples/{{LANGUAGE}}/basic-indicators.json'
+        },
+
+        //language properties
+        language: url.lang || {
+            id: "en",
+            strings: {
+                // English 
+                en: {"text_id_en_1": "text_value_in_pt", ...},
+                // Portuguese
+                pt: {"text_id_pt_1": "text_value_in_pt", ...}
+            }
+        },
+
+        bind: {
+            'ready': function() {
+                parseURL();
+            },
+            'change:state': function(evt, vals) {
+                showState(vals.state);
+            },
+            'change:language': function(evt, vals) {
+                setLanguage(vals);
+            }
+        }
 ```
 
 
