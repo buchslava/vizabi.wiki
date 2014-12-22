@@ -122,9 +122,6 @@ bind: {
       'change:query': function(query) {
           whenQueryChanged();
       }
-},
-ready: function() {
-      parseURL();
 }
 ```
 
