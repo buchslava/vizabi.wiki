@@ -1,5 +1,3 @@
-### Base
-
 Vizabi base contains set of key modules that are forming Vizabi's design. We go through each of them briefly in here.
 
 ####Class
@@ -74,6 +72,10 @@ Model module is an extension of [class](#class) module in which options are stor
 
 ####Tool-model
 Tool-model is an extension of the [model](#model) specifically used within [tools](#tool) to get and set state and data of a tool.
+
+
+###Hooks
+Hooks are these models that connect to a piece of data and They have these special attributes ```use ``` and  ```value ```, which vizabi uses to understand what is being linked to what.
 
 ####data
 Data is an extension of [class](#class) modules that loads data by calling Vizabi data readers and performs basic query caching to avoid unnecessary reloading of the data that is already loaded.
