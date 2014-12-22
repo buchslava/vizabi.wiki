@@ -41,7 +41,7 @@ myVizabi.setOptions("#bubble-chart", newOption);
 | language   |Localization Language ID to be used based on [ISO 639-1 standard](http://en.wikipedia.org/wiki/ISO_639-1 )                                                                                         | string   | ""        |
 | ui_strings | Localization strings to be used in the visualization, with multi-language support                                       | object   | {}        |
 | bind       | Callback functions for certain events such as ```change:state``` or ```change:language``` | object   | {}        |
-| ready      | Callback function for when the visualization tool and all its components are rendered                                    | function | undefined |
+| hooks       | Hooks are models that have the special ability to connect a piece of data to a certain component in a tool  | object   | {}        |
 
 ####Example
 
