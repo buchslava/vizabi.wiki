@@ -1,7 +1,5 @@
 In the previous page, it was explained how to start vizabi in a simple HTML page. There are, however, several options you should take into account.
 
-###Options
-
 The options is the third parameter in Vizabi initialization function:
 
 ```js
