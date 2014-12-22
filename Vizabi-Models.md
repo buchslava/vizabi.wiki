@@ -40,4 +40,30 @@ toolModel (toolModel)
 To make sense of the above tree, you should know that the reason ```bind``` and ```ui``` are mentioned as ```models``` is because in case there is no explicitly defined sub-model in ```src/model``` folder, vizabi considers it as the original model type. In any case, `toolModel` will always contain `state`, `data`, `language`, `ui` and `bind`, whether they are declared in the ```options``` or not. You can access sub-models and their properties from the ```model``` object just like any other Javascript object literal. For example, to know the value in the ```time model``` one can write ``this.model.state.time.value```.
 
 
-### Passing models to components
+### Passing and Using models
+As discussed earlier, when adding components in a tool or a sub-component in a component, we push components in the ```this.components``` array. To pass and use a model in a (sub)component, ```model``` array is passed as an attribute of each ```component``` object:
+
+```js
+this.components = [{
+    component: '_gapminder/timeslider',
+    placeholder: '.vzb-tool-placeholder',
+    model: ["data", "time", "time2", "state.time"]
+}];
+```
+
+
+In the (sub)component, we name the passed models locally with the order. Here is how it is done:
+
+```js
+init: function() {
+   ...
+   this.model_expects = ["myData", "time", "time2", "lines"] 
+   ...
+}
+```
+In order to get or set values of the models at a (sub)component level, we access the values from ```this.model``` object:
+
+```js
+var my_data_value = this.model.myData.value,
+    my_time_value = this.model.time.value;
+```
