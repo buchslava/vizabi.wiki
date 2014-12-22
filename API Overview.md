@@ -119,7 +119,8 @@ myVizabi.setOptions("#bubble-chart", newOption);
 While tools accept options during their initialization phase, you can change them dynamically after that via ```setOptions``` method:
 
 ```js
-myVizabi.setOptions(options);
+    myVizabi = new Vizabi("_examples/entity-picker", "#entity-picker", options);
+    myVizabi.setOptions(options);
 ```
 
 ***
