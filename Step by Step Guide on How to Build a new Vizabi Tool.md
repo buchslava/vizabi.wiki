@@ -11,7 +11,8 @@ As you can see, There are three different components in the image above. There i
 
 ### Create Popslider Tool
 
-* We create a folder named *popslider* under ```src/components/_examples```. After that, we add three files, namely ```pop-slider.js```, ```pop-slider.html``` and ```_pop-slider.scss```.
+#### Add the Tool JS and HTML Template
+We create a folder named *popslider* under ```src/components/_examples```. After that, we add three files, namely ```pop-slider.js```, ```pop-slider.html``` and ```_pop-slider.scss```.
 
 We first start by creating an HTML page that will embed our tool. In this page, we need a ```placeholder``` div. After that we create an option object and then we pass it to the instance of our tool that we will develop in future:
 
@@ -151,5 +152,141 @@ toolModelValidation: function(model) {
 }
 ```
 
-TO BE CONTINUED
- 
+####Add IndicatorDisplay component's JS and HTML Template
+We need a component that will show values of indicators for each entity (here, countries) that are selected. For this, just like the tool, we add ```indicator-display```under ```src/components/_examples``` and we add ```indicator-display.js```, ```indicator-display.html``` and ```_indicator-display.scss```.
+
+The HTML template in this case is really simple and just holds a single placeholder. It looks like the following:
+```html
+<div class="vzb-indicator-display">
+</div>
+```
+
+Now we will create the ```indicator-display.js``` file which handles most of the logic in our popslider tool. In the ```init``` function, we set the name and path of template in the component like before. Also, we internally name the two models that were passed to indicator-display component from the tool before to 'row' and 'time:
+
+```js
+//Indicator Display
+define([
+    'd3',
+    'lodash',
+    'base/utils',
+    'base/component'
+], function(d3, _, utils, Component) {
+
+    var IndicatorDisplay = Component.extend({
+
+
+        init: function(options, context) {
+            this.name = "indicator-display";
+            this.template = "components/_examples/indicator-display/indicator-display";
+
+            //define expected models for this component
+            this.model_expects = ["rows", "time"];
+
+            this._super(options, context);
+        },
+
+
+        domReady: function() {
+
+        },
+
+        modelReady: function() {
+
+            var time = parseInt(d3.time.format("%Y")(this.model.time.value), 10),
+                rows = this.model.rows.label.getItems(),
+                countriesCurr = [];
+
+            countriesCurr = _.filter(rows, function(d) {
+                return (d.time == time);
+            });
+
+
+            this.element.selectAll("p").remove();
+
+            this.element.selectAll("p")
+                .data(countriesCurr)
+                .enter()
+                .append("p");
+
+            this.resize();
+
+        },
+
+        resize: function() {
+            var indicator = this.model.rows.number.value,
+                _this = this;
+
+            this.element.selectAll("p")
+                .text(function(d) {
+
+                    // Will be handled later
+                    return "";
+                })
+                // Will set the color via row's color hook
+                .style("color", function(d) {
+                    return _this.model.rows.color.getValue(d);
+                });
+        },
+
+
+    });
+
+    return IndicatorDisplay;
+
+});
+```
+
+As you can see, the ```modelReady``` handles model-related logic becasue that is the function that is called every time a model changes. As the model changes, just the text will be re-drawn. The resize function however is called when there is a change in the size of the placeholder. An important part of ```resize``` function is to handle responsive visual changes. We get back to this function later in *responsiveness and styles* section.
+
+#### Add Year Display Component
+As you could see in the mock, we need a component that basically shows the current year we are in. This component's template is also simple:
+```html
+<div class="vzb-year-display">
+</div>
+```
+The main logic of Yeardisplay indicator lies in its ```year-display.js```:
+
+```js
+//Year Display
+define([
+    'd3',
+    'lodash',
+    'base/component',
+    'base/utils'
+], function(d3, _, Component, utils) {
+
+
+    var YearDisplay = Component.extend({
+
+        init: function(options, context) {
+            this.name = "year-display";
+            this.template = "components/_examples/year-display/year-display";
+
+            //define expected models for this component
+            this.model_expects = ["time"];
+
+            this._super(options, context);
+        },
+
+        modelReady: function() {
+            var time = this.model.time.getFormatted(); //gets formatted year
+            this.element.html(time);
+        }
+
+    });
+
+    return YearDisplay;
+
+});
+
+```
+
+As you can see, in the ```init``` function only set one internal model: ```time```. When the time value in the time model changes, new year will be set in the placeholder of the component and that is all.
+
+#### Add Vizabi Time Slider component
+
+Vizabi comes up with a time slider component that you can find under ```src/components/_gapminder/timeslider```. We will use this timeslider component and we do not really need to worry about this component as it is the same across all Vizabi tool. 
+
+
+Okay so far, you have done 80% of the job. So far, your tool should look something like the following:
+
