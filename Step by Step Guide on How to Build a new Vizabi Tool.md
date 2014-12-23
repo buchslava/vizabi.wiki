@@ -291,7 +291,7 @@ As you can see, in the ```init``` function only set one internal model: ```time`
 Vizabi comes up with a time slider component that you can find under ```src/components/_gapminder/timeslider```. We will use this timeslider component and we do not really need to worry about this component as it is the same across all Vizabi tool. 
 
 
-Okay so far, you have done 80% of the job. So far, your tool should look something like the following:![Vizabi unfinished tool](http://i.imgur.com/Gahhuft.png)
+Okay so far, you have done 80% of the job. So far, your tool should look something like the following:<img src="http://i.imgur.com/Gahhuft.png" width=600 height=400>
 
 You do not need to worry about this as we have not done something about adding styles and responsiveness.
 
