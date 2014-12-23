@@ -25,7 +25,7 @@ In order to ask for data for each ```state``` your visualization is in, you need
 ####Vizabi API
 #####Query Stats 
 Here is an example of a query that selects all the dimensions from a waffle:
-```json
+```js
 {
     [{
         SELECT: [‘*’],
