@@ -26,16 +26,15 @@ In order to ask for data for each ```state``` your visualization is in, you need
 #####Query Stats 
 Here is an example of a query that selects all the dimensions from a waffle:
 ```js
-{
-    [{
-        SELECT: [‘*’],
-        WHERE: {‘dimension’: [‘*’]},
-        FROM: ‘nameOfWaffle’
-    }],
-    lang: ‘en’
-}
+var query = {
+       [{
+          "SELECT": ["*"],
+          "WHERE": {"dimension": [‘*’]},
+          "FROM": "nameOfWaffle"
+       }],
+       "lang": "en"
+};
 ```
-
 
 #####Query Indicators
 Here is an example of a query that is made to get indicators of some entities in a tool:
