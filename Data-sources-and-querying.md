@@ -19,14 +19,15 @@ Data-readers are responsible for sending the request for data to a server or rea
 
 
 ####Vizabi API
-#####Query Stats 
 
-
-#####Query Indicators
 In order to ask for data for each ```state``` your visualization is in, you need to query for data. We follow a simple query language, similar to SQL but for JSON. In most cases querying happens at base model level in a method called ```getQuery```. Since each separate model is an extension of the base model, ```getQuery``` can be overwritten at each model's level.
 
 
+#####Query Stats 
+To be added later ...
 
+#####Query Indicators
+Here is an example of a query that is made to get indicators of some entities in a tool:
 ```js
 var query = [{
              "SELECT":[
