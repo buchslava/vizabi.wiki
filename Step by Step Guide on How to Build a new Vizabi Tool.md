@@ -218,9 +218,12 @@ define([
 
             this.element.selectAll("p")
                 .text(function(d) {
-
-                    // Will be handled later
-                    return "";
+                    var id = _.pick(d, ["geo", "time"]),
+                        label = _this.model.rows.label.getValue(id),
+                        number = _this.model.rows.number.getValue(id),
+                        string = label + ": ";
+                    // Responsiveness Will be handled later
+                    return number;
                 })
                 // Will set the color via row's color hook
                 .style("color", function(d) {
@@ -288,5 +291,149 @@ As you can see, in the ```init``` function only set one internal model: ```time`
 Vizabi comes up with a time slider component that you can find under ```src/components/_gapminder/timeslider```. We will use this timeslider component and we do not really need to worry about this component as it is the same across all Vizabi tool. 
 
 
-Okay so far, you have done 80% of the job. So far, your tool should look something like the following:
+Okay so far, you have done 80% of the job. So far, your tool should look something like the following:![](http://postimg.org/image/fboat5xb3/)
 
+You do not need to worry about this as we have not done something about adding styles and responsiveness.
+
+#### Styles & Responsiveness
+
+##### Make Year Display Responsive
+###### Styles
+We go inside the ```_year-display.scss``` and add the following styles:
+
+```scss
+//general styles
+.vzb-year-display {
+    color: $vzb-color-green;
+    font-family: $vzb-font-family;
+    font-weight: 700;
+    font-size: 4em;
+    padding: 20px;
+}
+
+//large specific styles
+&.vzb-large, &.vzb-medium {
+    .vzb-year-display {
+        font-size: 7em;
+    }
+}
+
+//medium specific styles
+&.vzb-large {
+    .vzb-year-display {
+        font-size: 9em;
+    }
+}
+
+```
+
+You can see that the ```.vzb-year-display``` class keeps the general styles of the component that does not change in different sizes. However, we also set the responsive styles with ```&.vzb-large```, ```&.vzb-medium```.
+
+###### JS
+Yeardisplay component does not need any javascript code to perform the needed responsiveness. 
+
+##### Make Indicator Display Responsive
+###### Styles
+
+We add the following styles to ```_indicator-display.scss```:
+
+```scss
+//general styles
+.vzb-indicator-display {
+    $indicatorColor: $vzb-color-grey;
+    color: $indicatorColor;
+    padding: 10px 30px;
+    font-family: $vzb-font-family;
+    overflow: hidden;
+    overflow-y: scroll;
+}
+
+```
+The style uses predefined reusable varibles such as $indicatorColor and $vzb-color-grey that are set under ```src/style/``` and we encourage you to use them as they are used across many tools and components in Vizabi. 
+
+######JS
+As we promised, we are going to re-visit the ```resize```function of Indicator display. Here, we use ```_this.getLayoutProfile()``` to get the size of the screen and we change how the numbers are being presented:
+
+```js
+resize: function() {
+    var indicator = this.model.rows.number.value,
+        _this = this;
+
+    //todo: hooks can't be hacked like this
+    this.element.selectAll("p")
+        .text(function(d) {
+
+            var id = _.pick(d, ["geo", "time"]),
+                label = _this.model.rows.label.getValue(id),
+                number = _this.model.rows.number.getValue(id),
+                string = label + ": ";
+
+            // Change the number format according to the size
+            if (_this.getLayoutProfile() === 'small' && indicator === 'pop') {
+                string += Math.round(number / 100000) / 10 + " M";
+            } else if (indicator === 'pop') {
+                string += Math.round(number).toLocaleString();
+            } else {
+                string += number.toLocaleString();
+            }
+
+            return string;
+        })
+        .style("color", function(d) {
+            return _this.model.rows.color.getValue(d);
+        });
+}
+```
+
+##### Mashup: Add all styles to the tool
+```scss
+.vzb-tool-pop-slider {
+    
+    @extend .vzb-tool;
+    @import'../../../components/_examples/year-display/year-display';
+    @import'../../../components/_examples/indicator-display/indicator-display';
+    @import'../../../components/_gapminder/timeslider/timeslider';
+    
+    //overwrite content style
+    .vzb-tool-content {
+        top: 0px !important;
+    }
+    .vzb-tool-intro {
+        text-align: center;
+        font-size: 14px;
+        margin: 0px;
+        padding: 20px 20px 0px 20px;
+        line-height: 1.5;
+        color: $vzb-color-grey;
+    }
+    .vzb-tool-year {
+        text-align: center;
+    }
+    .vzb-tool-display {
+        text-align: center;
+    }
+    .vzb-tool-timeslider {
+        @include absolute(auto, 20px, 20px, 20px);
+        display: block;
+        height: 50px;
+    }
+
+    &.vzb-large, &.vzb-medium {
+        .vzb-tool-year {
+            @include absolute(40px, 50%, auto, 0px);
+        }
+        .vzb-tool-display {
+        	@include absolute(40px, 0px, 10px, 50%);
+        	text-align: left;
+        }
+    }
+}
+```
+As you can see, the style section we need to extend the .vzb-tool class in the first step. Then we import the styles for each used component. After that, we set the styles for each placeholder and finally we add the devide dependent styles.
+
+#### Congrats!
+
+Congratulations, you made it! You made your first Vizabi tool called Popslider. If you hit some problems, you do not need to worry. We already have created the popslider according to this tutorial to ease your learning process. Check out the code here: [Vizabi Popslider Tool](https://github.com/Gapminder/vizabi/tree/develop/src/tools/_examples/pop-slider)
+If you still could not get around your issue, post an issue in our Github page and we will definitely help!
+
+Happy coding!
