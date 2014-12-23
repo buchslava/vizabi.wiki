@@ -18,7 +18,11 @@ Data source can be a local JSON file that contains the actual data or it can be 
 Data-readers are responsible for sending the request for data to a server or read the JOSN files locally. Currently, Vizabi has two data-readers: ```local-json``` which reads JSON files locally, and ```slow-local-json``` which is another implementation of ```local-json```, used specifically for a Vizabi tool called [Population by Age](https://github.com/kobylin/vizabi/tree/feature/population-by-age-chart).
 
 
-####Query
+####Vizabi API
+#####Query Stats 
+
+
+#####Query Indicators
 In order to ask for data for each ```state``` your visualization is in, you need to query for data. We follow a simple query language, similar to SQL but for JSON. In most cases querying happens at base model level in a method called ```getQuery```. Since each separate model is an extension of the base model, ```getQuery``` can be overwritten at each model's level.
 
 
