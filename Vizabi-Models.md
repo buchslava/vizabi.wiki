@@ -40,6 +40,36 @@ toolModel (toolModel)
 To make sense of the above tree, you should know that the reason ```bind``` and ```ui``` are mentioned as ```models``` is because in case there is no explicitly defined sub-model in ```src/model``` folder, vizabi considers it as the original model type. In any case, `toolModel` will always contain `state`, `data`, `language`, `ui` and `bind`, whether they are declared in the ```options``` or not. You can access sub-models and their properties from the ```model``` object just like any other Javascript object literal. For example, to know the value in the ```time model``` one can write ``this.model.state.time.value```.
 
 
+### Models: types and extending
+Vizabi already comes with a set of models that you can find under ```src/models/```. For example, ```data``` model handles operations such reading files with readers and ```entities``` model takes care of all the entities that exist in data or needs to shown, hidden and etc. 
+
+In order to create your own model, you need to create ```your-model.js``` under ```src/models/```. After extending base model in your class and creating an ```init``` function, you are good to go. In your ```init``` function, you need to define default attributes of your model and call  the init function of the base model after that:
+
+```js
+define([
+    'lodash',
+    'base/model'
+], function(_, Model) {
+
+    var MyNewModel = Model.extend({
+        init: function(values, parent, bind) {
+
+            // Here you set your default attributes
+            values = _.extend({
+                'attr_first': 'default_value_first',
+                'attr_second': 'default_value_second',
+                ...
+            }, values);
+
+            this._super(values, parent, bind);
+        }
+
+    });
+
+    return MyNewModel;
+});
+```
+
 ### Passing and Using models
 As discussed earlier, when adding components in a tool or a sub-component in a component, we push components in the ```this.components``` array. To pass and use a model in a (sub)component, ```model``` array is passed as an attribute of each ```component``` object:
 
