@@ -12,7 +12,7 @@ var myBubbleChart = new Vizabi("bubble-chart", "#bubble-chart", {
    bind: { ... }
 });
 ```
-The Vizabi object contains a function called ```setOptions(<div selector>, <new options>)``` which allows you to change the options during run-time, after the tool has already been rendered. This might be specially useful if you want to set new configuration options based on external user interaction. Vizabi always overwrites the new options with the current ones:
+The Vizabi object contains a function called ```setOptions(<new options>)``` which allows you to change the options during run-time, after the tool has already been rendered. This might be specially useful if you want to set new configuration options based on external user interaction. Vizabi always overwrites the new options with the current ones:
 
 ```js
 var newOption = {
@@ -27,7 +27,7 @@ var newOption = {
         unit: [1, 1000000, 1000]
     }
 };
-myVizabi.setOptions("#bubble-chart", newOption);
+myVizabi.setOptions(newOption);
 ```
 
 #### List of all available options:
