@@ -69,7 +69,15 @@ In order to get the related data from size hook, bubble-chart component has the 
 ```js
 var value = this.model.marker.size.getValue(dataObject);
 ```
+###Types of hooks
 
- 
+There are 4 types of hooks:
+
+*  **value**: hooks to a specific value
+*  **property**: hooks to an entity property (e.g.: "geo.name", "geo.region"...)
+*  **indicator**: hooks to an indicator (e.g.: "pop", "lex", "gdp_per_cap")
+*  **time**: hooks to a property of time (e.g.: "start", "end") (WIP)
+
+The type of hook is determined by the attribute `use`, and the specific hooked data is passed through `value`.
 
 
