@@ -60,6 +60,23 @@ var query = [{
 
 In this example, we are selecting identifier, name and region of entities with ```world``` as their dimension and ```planet``` as their category which they have data from 1990 to 2012 for indicators ```lex```, ```gdp``` and ```pop```. In addition, as it can be seen, the response will come with English localized language texts.
 
+
+
+### Data objects
+After receiving data back from the model, we suggest that you keep it in a structure close to the following to enforce similarity among different tools and components in Vizabi:
+
+this.data = [{
+      "geo": "swe",
+      "name": "Sweden",
+      "region": "eur",
+      "category": ["country"],
+      "values": [
+        { "time": "1990", "gdp": "65468" },
+        { "time": "1991", "gdp": "65468" },
+          ...
+       ]
+ }, 
+ ...];
 ***
 
 ##### [< Previous](https://github.com/Gapminder/vizabi/wiki/Strings-and-translation) | [# Home] (https://github.com/Gapminder/vizabi/wiki)
