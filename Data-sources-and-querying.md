@@ -64,7 +64,7 @@ In this example, we are selecting identifier, name and region of entities with `
 
 ### Data objects
 After receiving data back from the model, we suggest that you keep it in a structure close to the following to enforce similarity among different tools and components in Vizabi:
-
+```js
 this.data = [{
       "geo": "swe",
       "name": "Sweden",
@@ -77,6 +77,7 @@ this.data = [{
        ]
  }, 
  ...];
+```
 ***
 
 ##### [< Previous](https://github.com/Gapminder/vizabi/wiki/Strings-and-translation) | [# Home] (https://github.com/Gapminder/vizabi/wiki)
