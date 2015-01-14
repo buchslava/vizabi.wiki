@@ -10,7 +10,7 @@ Real-time interpolator has been added to model.js getValue().
 No prefill solution has been added yet (that will do for now and we'll see if we need more)
 
 What you have to change  
-Interpolation requires the animatable variable (in our cases time) to be interpolatable. So whenever there is "time" it should be Date object. No time as strings '1997' anymore. Your tools might need a minor adjustment, like removing Date to string conversion:  
+Interpolation requires the animatable variable (in our cases time) to be interpolatable. So whenever there is "time" in the dataset, it should be a Date object. No time as strings '1997' anymore. Your tools might need a minor adjustment, like removing Date to string conversion:  
 replace this     
 `this.time = d3.time.format(this.model.time.formatInput)(this.model.time.value);`  
 to this  
