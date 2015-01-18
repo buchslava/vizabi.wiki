@@ -17,4 +17,5 @@ to just this
 `this.model.time.value;`
 
 update: for example, see how i updated a mountain chart tool (mountain.js) to support interpolation [here]
-(https://github.com/Gapminder/vizabi/commit/052ef23c8f9cde548486e8205b8df183f1963b27)
+(https://github.com/Gapminder/vizabi/commit/052ef23c8f9cde548486e8205b8df183f1963b27) 
+the change is just 2 lines of code
