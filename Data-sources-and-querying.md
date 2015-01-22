@@ -72,7 +72,7 @@ Slow local JSON reader reads flat data file for pop-by-age tool specifically. Th
 ##### Meta Data Reader
 Reads unsupported meta data JSON files based on a flat JSON format. You can find it in ```src/readers/meta-json.js```.
 
-##### Data objects
+#### Data objects
 After receiving data back from the model, we suggest that you keep it in a structure close to the following to enforce similarity among different tools and components in Vizabi:
 ```js
 this.data = [{
