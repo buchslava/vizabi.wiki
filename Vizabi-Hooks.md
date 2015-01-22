@@ -80,4 +80,6 @@ There are 4 types of hooks:
 
 The type of hook is determined by the attribute `use`, and the specific hooked data is passed through `value`.
 
+***
 
+##### [< Previous](https://github.com/Gapminder/vizabi/wiki/Vizabi-Models) | [Next Page >](https://github.com/Gapminder/vizabi/wiki/Responsive-Design)
