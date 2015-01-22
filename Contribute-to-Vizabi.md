@@ -30,3 +30,7 @@ Check if you successfully added the `upstream` by running ```git remote -v````.
 * Merge the new changes into master:
 
         git merge upstream/master
+
+***
+
+##### [< Previous](https://github.com/Gapminder/vizabi/Vizabi-Dictionary) | [Home](https://github.com/Gapminder/vizabi/wiki/)
