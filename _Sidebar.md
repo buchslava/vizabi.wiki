@@ -11,6 +11,7 @@
 * [Responsive Design](https://github.com/Gapminder/vizabi/wiki/Responsive-Design)
 * [Strings and translation](https://github.com/Gapminder/vizabi/wiki/Strings-and-translation)
 * [Data sources and querying](https://github.com/Gapminder/vizabi/wiki/Data-sources-and-querying)
+* [Data Readers] (https://github.com/Gapminder/vizabi/wiki/Data-Readers)
 * [Step by Step Guide on How to Create a Vizabi Tool](https://github.com/Gapminder/vizabi/wiki/Step-by-Step-Guide-on-How-to-Build-a-new-Vizabi-Tool)
 * [Vizabi Components: Complete List] (https://github.com/Gapminder/vizabi/wiki/Vizabi-Components)
 * [Vizabi Dictionary] (https://github.com/Gapminder/vizabi/wiki/Vizabi-Dictionary)
