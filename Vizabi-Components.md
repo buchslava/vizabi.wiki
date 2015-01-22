@@ -15,6 +15,10 @@ Here is a list of all Vizabi components along with their purpose, their mock and
 * Buttonlist
 * Entity Picker
 * Header
+
+***
+
+##### [< Previous](https://github.com/Gapminder/vizabi/wiki/Step-by-Step-Guide-on-How-to-Build-a-new-Vizabi-Tool) | [Next Page >](https://github.com/Gapminder/vizabi/wiki/Vizabi-Dictionary)
 * Line Chart
 * Timeslider
 
