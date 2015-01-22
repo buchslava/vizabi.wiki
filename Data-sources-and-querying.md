@@ -61,8 +61,18 @@ var query = [{
 In this example, we are selecting identifier, name and region of entities with ```world``` as their dimension and ```planet``` as their category which they have data from 1990 to 2012 for indicators ```lex```, ```gdp``` and ```pop```. In addition, as it can be seen, the response will come with English localized language texts.
 
 
+#### Vizabi JSON Readers:
+Vizabi reads data files in **JSON** and **CSV** formats. Here is a list of Vizabi data readers with their descriptions:
 
-### Data objects
+
+##### Local JSON Reader
+Local JSON Reader reads JSON flat fake response that are according to Waffle server’s response. It also performs post-processing such as filtering geo and other *where* clauses. You can find it in ```src/readers/local-json.js```.
+##### Slow Local JSON Reader
+Slow local JSON reader reads flat data file for pop-by-age tool specifically. This is because of specific needs that pop by age tool has. You can find it in ```src/readers/slow-json.js```.
+##### Meta Data Reader
+Reads unsupported meta data JSON files based on a flat JSON format. You can find it in ```src/readers/meta-json.js```.
+
+##### Data objects
 After receiving data back from the model, we suggest that you keep it in a structure close to the following to enforce similarity among different tools and components in Vizabi:
 ```js
 this.data = [{
@@ -78,16 +88,7 @@ this.data = [{
  }, 
  ...];
 ```
-### Vizabi JSON Readers:
-Vizabi reads data files in **JSON** and **CSV** formats. Here is a list of Vizabi data readers with their descriptions:
 
-
-#### Local JSON Reader
-Local JSON Reader reads JSON flat fake response that are according to Waffle server’s response. It also performs post-processing such as filtering geo and other *where* clauses. You can find it in ```src/readers/local-json.js```.
-#### Slow Local JSON Reader
-Slow local JSON reader reads flat data file for pop-by-age tool specifically. This is because of specific needs that pop by age tool has. You can find it in ```src/readers/slow-json.js```.
-#### Meta Data Reader
-Reads unsupported meta data JSON files based on a flat JSON format. You can find it in ```src/readers/meta-json.js```.
 ***
 
-##### [< Previous](https://github.com/Gapminder/vizabi/wiki/Strings-and-translation) | [# Home] (https://github.com/Gapminder/vizabi/wiki)
+##### [< Previous](https://github.com/Gapminder/vizabi/wiki/Strings-and-translation) | [Next >](https://github.com/Gapminder/vizabi/wiki/Step-by-Step-Guide-on-How-to-Build-a-new-Vizabi-Tool)
