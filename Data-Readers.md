@@ -6,4 +6,4 @@ Local JSON Reader reads JSON flat fake response that are according to Waffle ser
 ### Slow Local JSON Reader
 Slow local JSON reader reads flat data file for pop-by-age tool specifically. This is because of specific needs that pop by age tool has. You can find it in ```src/readers/slow-json.js```.
 ### Meta Data Reader
-Reads unsupported meta data JSON files based on a flat JSON format. You can find it in ```src/readers/meta-json.js'.
+Reads unsupported meta data JSON files based on a flat JSON format. You can find it in ```src/readers/meta-json.js```.
