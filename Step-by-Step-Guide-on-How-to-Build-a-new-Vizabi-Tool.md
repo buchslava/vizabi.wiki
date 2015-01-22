@@ -440,3 +440,7 @@ Congratulations, you made it! You made your first Vizabi tool called Popslider. 
 If you still could not get around your issue, post an issue in our Github page and we will definitely help!
 
 Happy coding!
+
+***
+
+##### [< Previous](https://github.com/Gapminder/vizabi/wiki/Data:-Option,-Source,-Readers-and-Data-Object) | [Next Page >](https://github.com/Gapminder/vizabi/wiki/Vizabi-Components)
