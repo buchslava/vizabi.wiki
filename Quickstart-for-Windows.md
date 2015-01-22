@@ -110,4 +110,4 @@ When done, restart the command prompt for changes to take effect and run again `
 
 ***
 
-##### [< Previous](https://github.com/Gapminder/vizabi/wiki) | [Next Page >](https://github.com/Gapminder/vizabi/wiki/How-to-use-Vizabi)
+##### [< Previous](https://github.com/Gapminder/vizabi/Quickstart-for-mac-and-linux) | [Next Page >](https://github.com/Gapminder/vizabi/wiki/How-to-use-Vizabi)
