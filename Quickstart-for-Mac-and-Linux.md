@@ -83,4 +83,4 @@ grunt build
 You can find the build output under ```dist/```.
 ***
 
-##### [< Previous](https://github.com/Gapminder/vizabi/wiki) | [Next Page >](https://github.com/Gapminder/vizabi/wiki/How-to-use-Vizabi)
+##### [< Previous](https://github.com/Gapminder/vizabi/wiki) | [Next Page >](https://github.com/Gapminder/vizabi/wiki/Quickstart-for-Windows)
