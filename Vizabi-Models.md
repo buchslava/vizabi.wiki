@@ -97,3 +97,7 @@ In order to get or set values of the models at a (sub)component level, we access
 var my_data_value = this.model.myData.value,
     my_time_value = this.model.time.value;
 ```
+
+***
+
+##### [< Previous](https://github.com/Gapminder/vizabi/wiki/How-to-create-a-Vizabi-component) | [Next Page >](https://github.com/Gapminder/vizabi/wiki/Vizabi-Hooks)
