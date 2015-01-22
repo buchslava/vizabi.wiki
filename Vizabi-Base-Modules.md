@@ -74,11 +74,15 @@ Model module is an extension of [class](#class) module in which options are stor
 Tool-model is an extension of the [model](#model) specifically used within [tools](#tool) to get and set state and data of a tool.
 
 
-###Hooks
+####Hooks
 Hooks are these models that connect to a piece of data and They have these special attributes ```use ``` and  ```value ```, which vizabi uses to understand what is being linked to what.
 
 ####Data
 Data is an extension of [class](#class) modules that loads data by calling Vizabi data readers and performs basic query caching to avoid unnecessary reloading of the data that is already loaded.
+
+
+####Reader
+Reader is the base class for all type of client/server side data readers in Vizabi. Functions such as ```read``` and ```filter``` are common amongst all types of reader, therefore they are in the base reader class.
 
 ####Util
 Util is a singleton module that provides a set of toolkit functions.
