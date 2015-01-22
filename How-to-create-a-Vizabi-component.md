@@ -73,4 +73,4 @@ Note: It is possible to create a new Vizabi module only by adding the Javascript
 
 ***
 
-##### [< Previous](https://github.com/Gapminder/vizabi/wiki/How-to-create-a-Vizabi-tool) | [Next Page >](https://github.com/Gapminder/vizabi/wiki/Responsive-Design)
+##### [< Previous](https://github.com/Gapminder/vizabi/wiki/How-to-create-a-Vizabi-tool) | [Next Page >](https://github.com/Gapminder/vizabi/wiki/Vizabi-Models)
