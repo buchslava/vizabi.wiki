@@ -23,4 +23,4 @@ In case you set the current language to another one via ```setOptions("language"
 
 ***
 
-##### [< Previous](https://github.com/Gapminder/vizabi/wiki/Responsive-Design) | [Next Page >](https://github.com/Gapminder/vizabi/wiki/Data-sources-and-querying)
+##### [< Previous](https://github.com/Gapminder/vizabi/wiki/Responsive-Design) | [Next Page >](https://github.com/Gapminder/vizabi/wiki/Data:-Option,-Source,-Readers-and-Data-Object)
