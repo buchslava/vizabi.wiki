@@ -10,7 +10,7 @@ This merge includes:
 - hook_to attribute mandatory in state
 - the keyword "use" was replaced with "hook" in this version (but beware: it will be changed again soon)
 - possible to load external data without using hooks or data readers
-- fixes to some serious events issues, 'ready' is now being called correctly and the method `modelReady` is logically equivalent to ready and change (being called in either one of those) (see Issues #50 #51 #54 #58) 
+- fixes to some serious events issues, 'ready' is now being called correctly and the method `modelReady` is logically equivalent to ready and change (being called in either one of those) (see Issues #50 #51 #54 #58 #32) 
 - models and hooks have a type and components expect models of specific types
 - easier to debug using Google Chrome's timeline (with Vizabi events being recorded)
 - The event `load_end` does not exist anymore. Only `ready`, when all data is ready to be used.
