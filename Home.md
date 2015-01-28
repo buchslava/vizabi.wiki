@@ -21,4 +21,4 @@ The following list provides some parts that Vizabi will benefit from your contri
 
 
 
-##### [Next page >](https://github.com/Gapminder/vizabi/wiki/Quickstart)
+##### [Next page >](https://github.com/Gapminder/vizabi/wiki/Quickstart-for-Mac-and-Linux)
