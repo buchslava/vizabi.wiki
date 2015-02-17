@@ -2,6 +2,16 @@
 
 Write the date, the title of the change linked to the merge commit, and description on what has changed and how developers should adapt their code to the latest changes. **Only do it for major updates that affect what other people's work and only when they're merged to `develop`**
 
+##17 Feb 2015 - [Testing and multi dimensions](https://github.com/Gapminder/vizabi/commit/13d644236c654a241533ffe7b27dd7ecaaeb34ac)
+This merge includes:
+
+- Basic automated testing. You may write tests under the folder `spec` and run them with `grunt test:dev` (for browser) or `grunt test` (PhantomJS, terminal only). See [running example here](http://static.gapminderdev.org/vizabi/feature/jasmine_testing/test.html)
+- Multi dimensional support. See [example here](http://static.gapminderdev.org/vizabi/develop/preview_pages/_examples/multi-dimensional.html)
+
+####What you have to change  
+- Remove `'data'` and `'languages'` from `hook_to` from state. [Check this example](https://github.com/Gapminder/vizabi/blob/develop/preview_pages/_examples/bubble-chart.html#L206)
+- Write tests for your examples (if you want to take advantage of the benefits of it). See [how](https://github.com/Gapminder/vizabi/blob/develop/spec/preview_pages/_examples/bubble-chart-spec.js) and [read more about jasmine](http://jasmine.github.io/2.2/introduction.html).
+
 ##28 Jan 2015 - [Major events fixed and other model adjustments](https://github.com/Gapminder/vizabi/commit/13d644236c654a241533ffe7b27dd7ecaaeb34ac)
 
 ####Description  
