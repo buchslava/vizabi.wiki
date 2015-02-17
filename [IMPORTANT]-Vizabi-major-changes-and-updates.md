@@ -7,7 +7,7 @@ Write the date, the title of the change linked to the merge commit, and descript
 ####Description  
 This merge includes:
 
-- Basic automated testing. You may write tests under the folder `spec` and run them with `grunt test:dev` (for browser) or `grunt test` (PhantomJS, terminal only). See [running example here](http://static.gapminderdev.org/vizabi/feature/jasmine_testing/test.html)
+- Basic automated testing. You may write tests under the folder `spec` and run them with `grunt test:dev` (for browser) or `grunt test` (PhantomJS, terminal only). See [running example here](http://static.gapminderdev.org/vizabi/develop/test.html)
 - Multi dimensional support. See [example here](http://static.gapminderdev.org/vizabi/develop/preview_pages/_examples/multi-dimensional.html)
 
 ####What you have to change  
