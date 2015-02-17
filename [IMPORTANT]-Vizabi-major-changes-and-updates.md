@@ -2,7 +2,9 @@
 
 Write the date, the title of the change linked to the merge commit, and description on what has changed and how developers should adapt their code to the latest changes. **Only do it for major updates that affect what other people's work and only when they're merged to `develop`**
 
-##17 Feb 2015 - [Testing and multi dimensions](https://github.com/Gapminder/vizabi/commit/13d644236c654a241533ffe7b27dd7ecaaeb34ac)
+##17 Feb 2015 - [Testing and multi dimensions](https://github.com/Gapminder/vizabi/commit/cae456e251a21b0bd9278bbf173eb3ab54b1c049)
+
+####Description  
 This merge includes:
 
 - Basic automated testing. You may write tests under the folder `spec` and run them with `grunt test:dev` (for browser) or `grunt test` (PhantomJS, terminal only). See [running example here](http://static.gapminderdev.org/vizabi/feature/jasmine_testing/test.html)
