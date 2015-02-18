@@ -2,6 +2,15 @@
 
 Write the date, the title of the change linked to the merge commit, and description on what has changed and how developers should adapt their code to the latest changes. **Only do it for major updates that affect what other people's work and only when they're merged to `develop`**
 
+##18 Feb 2015 - [Validation function](https://github.com/Gapminder/vizabi/commit/d6d0642c0dbf2f4ea734c583d52ddabb84832aab)
+
+####Description  
+This merge includes:
+- Validation is simplified (no need to use `set`) [Example](https://github.com/Gapminder/vizabi/blob/d6d0642c0dbf2f4ea734c583d52ddabb84832aab/src/models/size.js#L31)
+
+####What you have to change  
+- In tools, the method `toolModelValidation` should be renamed to `validate`. It does not receive model as a parameter. Instead, you can access it with `this.model` (which is more intuitive) [Example](https://github.com/Gapminder/vizabi/blob/d6d0642c0dbf2f4ea734c583d52ddabb84832aab/src/tools/_examples/bubble-chart/bubble-chart.js#L44)
+
 ##17 Feb 2015 - [Testing and multi dimensions](https://github.com/Gapminder/vizabi/commit/cae456e251a21b0bd9278bbf173eb3ab54b1c049)
 
 ####Description  
