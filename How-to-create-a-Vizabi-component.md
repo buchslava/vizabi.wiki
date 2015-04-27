@@ -1,5 +1,16 @@
 ### Create a Vizabi Component
 
+**IMPORTANT** The easiest way to create a new tool is to use our generator. Navigate to the root folder of vizabi using the terminal and run:
+
+```sh
+yo vizabi
+```
+
+Follow instructions as presented. If you're creating a component and a tool, it's always easier to start from the component.
+
+---
+Otherwise, do it manually:
+
 In order to create a Vizabi component, follow these steps:
 
 * Create a folder called ```my-component-name``` under ```components/```.
@@ -23,10 +34,10 @@ var myComponent = Component.extend({
            // initialize elements here, for example SVG elements. domReady will be called only once
         },
         modelReady: function() {
-          // the main drawing can happen here. Modelready is called each time after a change in any bind model is set
+           // the main drawing can happen here. Modelready is called each time after a change in any bind model is set
         },
         resize: function() {
-          // how component will react in change of size of its placeholder
+           // how component will react in change of size of its placeholder
         }
     });
 
@@ -69,7 +80,9 @@ var myComponent = Component.extend({
 }
 ```
 
-Note: It is possible to create a new Vizabi module only by adding the Javascript module. 
+Note: It is possible to create a new Vizabi component only by adding the Javascript file.
+
+[SEE THE BAR CHART COMPONENT EXAMPLE](https://github.com/Gapminder/vizabi/tree/develop/src/components/_examples/bar-chart) 
 
 ***
 
