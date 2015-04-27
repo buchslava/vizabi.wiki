@@ -114,7 +114,7 @@ bind: {
 
 ```js
     var options = {
-        state: url.state || {
+        state: {
             entities: {
                 show: {
                     dim: 'geo',
@@ -153,15 +153,15 @@ bind: {
         //data properties
         data: {
             reader: 'local-json',
-            path: '../../data-waffles/examples/{{LANGUAGE}}/basic-indicators.json'
+            path: 'data/{{LANGUAGE}}/basic-indicators.json'
         },
 
         //language properties
-        language: url.lang || {
+        language: {
             id: "en",
             strings: {
                 // English 
-                en: {"text_id_en_1": "text_value_in_pt", ...},
+                en: {"text_id_en_1": "text_value_in_en", ...},
                 // Portuguese
                 pt: {"text_id_pt_1": "text_value_in_pt", ...}
             }
@@ -169,13 +169,13 @@ bind: {
 
         bind: {
             'ready': function() {
-                parseURL();
+                console.log("it's ready");
             },
             'change:state': function(evt, vals) {
-                showState(vals.state);
+                console.log("the state changed");
             },
             'change:language': function(evt, vals) {
-                setLanguage(vals);
+                console.log("language changed");
             }
         }
 ```
