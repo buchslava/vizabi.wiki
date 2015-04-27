@@ -43,6 +43,11 @@ var myTool = Tool.extend({
                 model: ["state.time"]
             }];
 
+            //set default options
+            this.default_options = {
+                ...
+            };
+
             ...
 
             // this calls init method of the component
@@ -77,6 +82,8 @@ var myTool = Tool.extend({
 	...
 }
 ```
+
+See the [BAR CHART EXAMPLE](https://github.com/Gapminder/vizabi/tree/develop/src/tools/_examples/bar-chart).
 
 ***
 
