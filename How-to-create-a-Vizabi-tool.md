@@ -1,5 +1,17 @@
 ### Create a Vizabi Tool
 
+**IMPORTANT** The easiest way to create a new tool is to use our generator. Navigate to the root folder of vizabi using the terminal and run:
+
+```sh
+yo vizabi
+```
+
+Follow instructions as presented. If you're creating a component and a tool, it's always easier to start from the component.
+
+---
+
+Otherwise, do it manually.
+
 In order to create a Vizabi tool, follow these steps:
 
 * Create a folder called ```my-tool-name``` under ```tools/```.
@@ -12,16 +24,24 @@ In order to create a Vizabi tool, follow these steps:
 var myTool = Tool.extend({
         init: function(parent, options) {
             // initial parameters
-            this.name = 'bar-chart';
+            this.name = 'my-tool-name';
             this.template = "tools/my-tool-name/my-tool-name";
 
             //add components here
             this.components = [{
-                component: 'path-to-example-or-gapminder-folder/name-of-component',
-                placeholder: '.vzb-tool-palceholder', //Class selector with vzb prefix
-                model: ['model1', 'model2', ...], // Name models that you are going to use
-            }, ...
-            ];
+                component: '_examples/bar-chart',
+                placeholder: '.vzb-tool-viz',
+                model: ["state.time", "state.entities", "state.marker", "language"] //pass models to component
+            }, {
+                component: '_gapminder/buttonlist',
+                placeholder: '.vzb-tool-buttonlist',
+                model: ['state', 'ui', 'language'],
+                buttons: ['fullscreen']
+            }, {
+                component: '_gapminder/timeslider',
+                placeholder: '.vzb-tool-timeslider',
+                model: ["state.time"]
+            }];
 
             ...
 
@@ -50,12 +70,9 @@ var myTool = Tool.extend({
 ```
 * Create your tool styles with SASS like the following code:
 ```css
-@import '../_tool.scss';
-
 .vzb-my-tool-title {
-	@extend .vizabi-tool;
 
-	/* import subcomponent styles */
+	/* import your specific subcomponent styles */
         @import '[path-to-subcomponent-style-file]';
 	...
 }
