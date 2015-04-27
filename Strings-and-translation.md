@@ -20,7 +20,7 @@ In order to use the feature, simply put your test inside the ```<% %>``` tag and
 ```html
 <div id="title"><%- t("title") %></div>
 ```
-In case you set the current language to another one via ```setOptions("language", "new-language-id")```, Vizabi will update the strings according to the new change.
+In case you set the current language to another one via ```setOptions({ language: { id: "pt" } })```, Vizabi will update the strings according to the new change.
 
 
 ***
