@@ -6,7 +6,6 @@ Here is a list of all Vizabi components along with their purpose, their mock and
 * Dropdown
 * Entity Display
 * Indicator Display
-* Table
 * Text Display
 * Year Display
 
