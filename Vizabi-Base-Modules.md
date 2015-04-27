@@ -90,4 +90,4 @@ Util is a singleton module that provides a set of toolkit functions.
 
 ***
 
-##### [< Previous](https://github.com/Gapminder/vizabi/wiki/API-Overview) | [Next Page >](https://github.com/Gapminder/vizabi/wiki/How-to-create-a-Vizabi-tool)
+##### [< Previous](https://github.com/Gapminder/vizabi/wiki/Vizabi-Options) | [Next Page >](https://github.com/Gapminder/vizabi/wiki/How-to-create-a-Vizabi-tool)
