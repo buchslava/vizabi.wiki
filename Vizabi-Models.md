@@ -17,9 +17,13 @@ var myVizabi = new Vizabi("_gapminder/a-gapminder-component", "#gapminder-compon
        time_alternative: {
           value: 2000
        },
+       marker: {
+          use: "indicator",
+          value: "pop"
+       }
     },
     data: { ... }, 
-    language: 'en',
+    language: { ... },
     ui: {...},
     bind: {...}
 });
@@ -31,6 +35,7 @@ toolModel (toolModel)
 |   |-- entities (Model)
 |   |-- time (timeModel)
 |   |-- time_alternative (timeModel)
+|   |-- marker (Model)
 |-- data (dataModel)
 |-- language (languageModel)
 |-- ui (Model)
@@ -77,17 +82,25 @@ As discussed earlier, when adding components in a tool or a sub-component in a c
 this.components = [{
     component: '_gapminder/a-gapminder-component',
     placeholder: '.vzb-tool-placeholder',
-    model: ["data", "time", "time2", "state.time"]
+    model: ["state.time", "state.time_alternative", "state.lines"]
 }];
 ```
-
 
 In the (sub)component, we name the passed models locally with the order. Here is how it is done:
 
 ```js
 init: function() {
    ...
-   this.model_expects = ["myData", "time", "time2", "lines"] 
+   this.model_expects = [{
+                name: "time",
+                type: "time"
+            }, {
+                name: "time2",
+                type: "time"
+            }, {
+                name: "lines",
+                type: "model"
+            }];
    ...
 }
 ```
