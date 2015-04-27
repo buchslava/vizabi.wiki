@@ -58,7 +58,7 @@ var myTool = Tool.extend({
 ```
 * Code your HTML template to contain different divs for each component. The following template has a title and a tool in which ```time-slider``` and ```buttonlist``` sub-components exist:
 ```html
-<div class="<%- (name || "") %> vizabi-tool">
+<div class="vzb-tool vzb-tool-<%- (name || "") %>">
 	<div class="vzb-my-tool-title"></div>
 	<div class="vzb-my-tool-content">
 		<div class="vzb-my-tool-stage">
