@@ -2,6 +2,10 @@
 
 Write the date, the title of the change linked to the merge commit, and description on what has changed and how developers should adapt their code to the latest changes. **Only do it for major updates that affect what other people's work and only when they're merged to `develop`**
 
+
+##4 Jun 2015 - [v0.5 Released](https://github.com/Gapminder/vizabi/releases/tag/v0.5)
+
+
 ##18 Feb 2015 - [Validation function](https://github.com/Gapminder/vizabi/commit/d6d0642c0dbf2f4ea734c583d52ddabb84832aab)
 
 ####Description  

@@ -1,19 +1,21 @@
 ![Gapminder Vizabi 0.4](http://static.gapminder.org/vizabi/vizabi.jpg)
 
-Welcome to the vizabi wiki! Here you can find information and documentation about the project.
+Link to documentation: [http://static.gapminderdev.org/vizabi/docs/](http://static.gapminderdev.org/vizabi/docs/)
 
 ####What is Vizabi?
-Gapminder Vizabi is our framework for developing visual exploration tools that with support for mobile devices, responsiveness, localization, embedding support and unified data schema. You can use Vizabi to create a new visualization based on your data or modify our set of vizualization tools.  
+Gapminder Vizabi is our framework for developing visual exploration tools that with support for embedding, responsiveness, localization, interaction and unified data schema. You can use Vizabi to create a new visualization based on your data or modify our set of vizualization tools.  
 
 ####Can I see it in action?
-Yes. See our example pages here: [Vizabi Examples Index](http://static.gapminderdev.org/vizabi/develop/preview_pages/).
+Yes. See our example pages here: [Vizabi Examples Index](http://static.gapminderdev.org/vizabi/develop/preview/).
 
 #### Contribution
-The following list provides some parts that Vizabi will benefit from your contribution:
-* Unit Testing: Write Unit Tests for Vizabi. The priority is with base classes, of course.
-* Tools & Components: Create More tools for Vizabi. [D3js](www.d3js.org) gallery has inspiring examples: [D3 Gallery](https://github.com/mbostock/d3/wiki/Gallery)
-* Styles: Contribute to Vizabi by enhancing the user experience. 
 
+You can contribute to the development of tools or the framework.
 
+Here are some of the things we would love to improve:
 
-##### [Next page >](https://github.com/Gapminder/vizabi/wiki/Quickstart-for-Mac-and-Linux)
+- Development of awesome visualization tools
+- Improvement of QA and testing routines
+- More readers that support various data formats
+- More buttons and UI controls
+- Offline support
