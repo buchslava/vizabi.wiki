@@ -21,6 +21,8 @@ How to elegantly bind a reusable function to d3 events, while maintaining `this`
             return {
                 mousemove: function (d, i) {
                     //stuff here
+                    //d is the element in selection, i is index, this is mousemove context
+                    //_this still works as the tool context!
                 },
                 mouseout: function (d, i) {
                     //stuff here
