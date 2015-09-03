@@ -1,0 +1,29 @@
+How to elegantly bind a reusable function to d3 events, while maintaining `this` to be the context of the event and `_this` to be the context of the tool. additional constants can be kept under interact()
+
+```
+        someFunction: function() {
+
+            //add interaction
+            myD3selection
+                .on("mousemove", this.interact().mousemove)
+                .on("mouseout", this.interact().mouseout);
+
+            someOtherD3selection
+                .on("mousemove", this.interact().mousemove)
+                .on("mouseout", this.interact().mouseout);
+            
+        },
+    
+        
+        interact: function() {
+            var _this = this;
+            
+            return {
+                mousemove: function (d, i) {
+                    //stuff here
+                },
+                mouseout: function (d, i) {
+                    //stuff here
+                }
+        },
+```
