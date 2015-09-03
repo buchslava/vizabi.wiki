@@ -1,4 +1,4 @@
-How to elegantly bind a reusable function to d3 events, while maintaining `this` to be the context of the event and `_this` to be the context of the tool. additional constants can be kept under interact()
+How to elegantly bind a reusable function to d3 events, while maintaining `this` to be the context of the event and `_this` to be the context of the tool. additional constants can be kept under `interact: function() {`
 
 ```
         someFunction: function() {
