@@ -5,17 +5,17 @@ How to elegantly bind a reusable function to d3 events, while maintaining `this`
 
             //add interaction
             myD3selection
-                .on("mousemove", this.interact().mousemove)
-                .on("mouseout", this.interact().mouseout);
+                .on("mousemove", this._interact().mousemove)
+                .on("mouseout", this._interact().mouseout);
 
             someOtherD3selection
-                .on("mousemove", this.interact().mousemove)
-                .on("mouseout", this.interact().mouseout);
+                .on("mousemove", this._interact().mousemove)
+                .on("mouseout", this._interact().mouseout);
             
         },
     
         
-        interact: function() {
+        _interact: function() {
             var _this = this;
             
             return {
