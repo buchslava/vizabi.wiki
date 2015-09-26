@@ -1,6 +1,6 @@
 ![Gapminder Vizabi 0.4](http://static.gapminder.org/vizabi/vizabi.jpg)
 
-Link to documentation: [http://static.gapminderdev.org/vizabi/docs/](http://static.gapminderdev.org/vizabi/docs/)
+Link to documentation: [vizabi.org/docs/](vizabi.org/docs/)
 
 ####What is Vizabi?
 Gapminder Vizabi is our framework for developing visual exploration tools that with support for embedding, responsiveness, localization, interaction and unified data schema. You can use Vizabi to create a new visualization based on your data or modify our set of vizualization tools.  
