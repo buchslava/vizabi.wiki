@@ -22,11 +22,11 @@ You can alternatively install GitHub client [for Windows](https://windows.github
 * Windows/Mac/Linux
 
 ####Dependencies
-Vizabi depends on [Node+npm](http://nodejs.org/), [Bower](https://github.com/bower/bower), [Grunt](https://github.com/gruntjs/grunt), and [SASS](http://sass-lang.com/).  
+Vizabi depends on [Node+npm](http://nodejs.org/), [Bower](https://github.com/bower/bower) and [SASS](http://sass-lang.com/).  
 *Bower depends on [mySysGit](http://git-scm.com/downloads)*. *SASS depends on [Ruby](https://www.ruby-lang.org/) and [RubyGems](https://rubygems.org/pages/download).*  
 
 
-**Node** is a platform for building network applications. [Install it](http://nodejs.org/) first. When done you will be able to use the included Node Package Manager (npm) to install Bower and Grunt. You can verify the installation by opening command prompt (in any folder) and checking the version, like this:
+**Node** is a platform for building network applications. [Install it](http://nodejs.org/) first. When done you will be able to use the included Node Package Manager (npm) to install Bower and Gulp (and other dependencies). You can verify the installation by opening command prompt (in any folder) and checking the version, like this:
   
 <img src="http://angieskazka.github.io/quickstart-images/21.PNG" alt=""/>
 
@@ -39,14 +39,13 @@ npm install -g bower
 *Note:* You may need to use sudo (for Mac, nix, BSD etc) or run your command shell as Administrator (for Windows) to do this.  
 *Note:* You can check the success by running `bower -v`. Should get the version code.
 
-**Grunt** is the Javascript task runner, which would automate the boring things like compiling SASS, building the app and updating your browser window when you save the code. It can also be installed with npm (again, globally):
+**Gulp** is the task runner, which would automate the boring things like compiling SASS, building the app and updating your browser window when you save the code. It can also be installed with npm (again, globally):
 
 ```sh
-npm install -g grunt-cli
+npm install -g gulp
 ```
 
-*Note:* You may need admin/root privilege  
-*Note:* Now, if you type `grunt` it will return `grunt-cli: The grunt command prompt interface. (v0.1.13)` and complain that there is no Gruntfile. That's correct.
+*Note:* You may need admin/root privilege 
 
 **Ruby and Ruby Gems** are needed for using SASS (see later). Ruby is the language and Ruby Gems is the package manager for it
 
@@ -82,20 +81,24 @@ bower install
 *Note:* Look what you got in the response. If you got `ENOGIT` error, see [troubleshooting section](https://github.com/Gapminder/vizabi/wiki/Quickstart-%E2%80%94-simplified,-windows-included#running-and-developing)
 
 ####Running and Developing
-We use grunt to build Vizabi. You can run Vizabi for Development or Production: ```grunt [dev|build]```.
+We use gulp to build Vizabi. You can run Vizabi for Development or Production: ```gulp [dev|build]```.
 
 In order to run the project in development mode, go to Vizabi folder in your command prompt and type the following:
 ```sh
-grunt dev
+gulp dev
 ```
-With this, Grunt will automatically start a local server and open the example pages in your browser at [http://localhost:9000/](http://localhost:9000/). You can see the list of data visualization examples . Vizabi support Grunt tasks such as ```watch```, ```copy``` to ease development in this mode.
+or just
+```sh
+gulp
+```
+With this, Gulp will automatically start a local server and open the example pages in your browser at [http://localhost:8080/](http://localhost:8080/). You can see the list of data visualization examples.
 
 In order to build the project, type the following:
 ```sh
-grunt build
+gulp build
 ```
 
-You can find the build output under ```dist/```.
+You can find the build output under ```build/```.
 
 ####Troubleshooting
 When doing `bower install`, if you got "ENOGIT" error
