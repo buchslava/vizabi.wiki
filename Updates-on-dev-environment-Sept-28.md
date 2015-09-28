@@ -50,4 +50,4 @@ Same as `gulp dev`. Notice that **grunt** is no longer supported
 - Gulp instead of Grunt (and one `gulpfile.js` instead of multiple files under `grunt/*`)
 - All generated files and now under `build/`
 - The source for preview pages is not located under `./preview_src/` anymore, but under `./preview/`
-- Preview pages do not use Assemble.io anymore. It uses Jade instead, which simplifies learning
+- Preview pages do not use the framework Assemble.io anymore. It uses [Jade](http://jade-lang.com/) templating instead, which simplifies learning.
