@@ -32,7 +32,7 @@ node -v
 
 5 - Install gulp task runner
 ```bash
-$ npm install --global gulp
+npm install --global gulp
 ````
 
 6 - Install dependencies
