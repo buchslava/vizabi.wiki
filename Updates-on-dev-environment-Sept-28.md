@@ -30,7 +30,12 @@ node -v
 #it should print v 4.0.0
 ````
 
-5 - Install dependencies
+5 - Install gulp task runner
+```bash
+$ npm install --global gulp
+````
+
+6 - Install dependencies
 ```bash
 npm install
 bower install
@@ -38,7 +43,7 @@ bower install
 
 if `npm install` doesn't work, try `sudo npm install`
 
-6 - Run project
+7 - Run project
 ```bash
 gulp
 ````
