@@ -24,9 +24,9 @@ sudo npm cache clean -f
 sudo npm install -g n
 sudo n stable
 ````
-Windows
-Uninstall the old node.js
-Download and install node from the official site https://nodejs.org/en/
+Windows  
+Uninstall the old node.js  
+Download and install node from the official site https://nodejs.org/en/  
 
 4 - Check if your version of node is correct.
 ```bash
