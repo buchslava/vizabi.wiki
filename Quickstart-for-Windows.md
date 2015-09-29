@@ -13,7 +13,6 @@ cd vizabi
 
 You can alternatively install GitHub client [for Windows](https://windows.github.com/) or [for Mac](https://mac.github.com/). Then return to [Vizabi page on Github](https://github.com/Gapminder/vizabi/) and press `Clone in desktop` button to the left. The installed GitHub client should ask you where to put the files and then automatically proceed with cloning:  
 
-<img src="https://help.github.com/assets/images/help/repository/clone_in_mac.jpg" alt="" height="100"/>
 <img src="http://angieskazka.github.io/quickstart-images/11.png" alt="" height="100"/>
 <img src="http://angieskazka.github.io/quickstart-images/12.PNG" alt="" height="100"/>
 
@@ -91,7 +90,7 @@ or just
 ```sh
 gulp
 ```
-With this, Gulp will automatically start a local server and open the example pages in your browser at [http://localhost:8080/](http://localhost:8080/). You can see the list of data visualization examples.
+With this, Gulp will automatically start a local server and open the example pages in your browser at [http://localhost:8080/](http://localhost:9000/). You can see the list of data visualization examples.
 
 In order to build the project, type the following:
 ```sh
