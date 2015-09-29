@@ -21,7 +21,7 @@ You can alternatively install GitHub client [for Windows](https://windows.github
 * Windows/Mac/Linux
 
 ####Dependencies
-Vizabi depends on [Node+npm](http://nodejs.org/), [Bower](https://github.com/bower/bower) and [SASS](http://sass-lang.com/).  
+Vizabi depends on [Node+npm](http://nodejs.org/), [Bower](https://github.com/bower/bower), [SASS](http://sass-lang.com/) and [Gulp](http://gulpjs.com/). ~~before we had Grunt but not any longer~~  
 *Bower depends on [mySysGit](http://git-scm.com/downloads)*. *SASS depends on [Ruby](https://www.ruby-lang.org/) and [RubyGems](https://rubygems.org/pages/download).*  
 
 
@@ -44,7 +44,8 @@ npm install -g bower
 npm install -g gulp
 ```
 
-*Note:* You may need admin/root privilege 
+*Note:* You may need admin/root privilege  
+*Note:* Before we had Grunt in place of Gulp. It's gone [learn more](https://github.com/Gapminder/vizabi/wiki/Updates-on-dev-environment-Sept-28)
 
 **Ruby and Ruby Gems** are needed for using SASS (see later). Ruby is the language and Ruby Gems is the package manager for it
 
