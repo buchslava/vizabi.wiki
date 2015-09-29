@@ -17,7 +17,7 @@ You can alternatively install GitHub client [for Windows](https://windows.github
 <img src="http://angieskazka.github.io/quickstart-images/12.PNG" alt="" height="100"/>
 
 ####System requirements:
-* All dependencies together take around 500 MB of disk space plus Vizabi itself is ~150 MB.
+* All dependencies together take around 500 MB of disk space plus Vizabi itself is ~200 MB.
 * Windows/Mac/Linux
 
 ####Dependencies
