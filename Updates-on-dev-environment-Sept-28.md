@@ -18,11 +18,15 @@ rm -rf lib
 ````
 
 3 - Update your version of node 
+Mac/Linux
 ```bash
 sudo npm cache clean -f
 sudo npm install -g n
 sudo n stable
 ````
+Windows
+Uninstall the old node.js
+Download and install node from the official site https://nodejs.org/en/
 
 4 - Check if your version of node is correct.
 ```bash
@@ -35,7 +39,7 @@ node -v
 npm install --global gulp
 ````
 
-6 - Install dependencies
+6 - Install dependencies (this needs to be run in Vizabi folder)
 ```bash
 npm install
 bower install
