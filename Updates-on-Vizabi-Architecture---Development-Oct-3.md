@@ -55,7 +55,7 @@ export default Events;
 
 file ./base/model.js:
 ```javascript
-import Events from './events';
+import Events from 'events';
 
 var Model = Events.extend({
    init: function() { /* ... */ }
@@ -64,9 +64,30 @@ var Model = Events.extend({
 export default Model;
 ```
 
-Every resource needed (dependency) is **imported**. Whatever the module provides is **exported**. The syntax is the [ECMAScript 6 modules final syntax](http://www.2ality.com/2014/09/es6-modules-final.html) and you can have a good introduction on how to write and use ES6 modules on [jsmodules.io](http://jsmodules.io/). It's quite simple actually. Usually you just import things like the example above. [Check out this example from our code](https://github.com/Gapminder/vizabi/blob/feature/es6_module_loader/src/base/layout.js#L1)
+Every resource needed (dependency) is **imported**. Whatever the module provides is **exported**. The syntax is the [ECMAScript 6 modules final syntax](http://www.2ality.com/2014/09/es6-modules-final.html) and you can have a good introduction on how to write and use ES6 modules on [jsmodules.io](http://jsmodules.io/). It's quite simple actually. Usually you just import things like the example above. [Check out this example from our code](https://github.com/Gapminder/vizabi/blob/develop/src/base/layout.js#L1)
 
 In the end, `Vizabi` is exported as a global variable, as before, but only what we choose to be public is accessible. Moreover, internal components and tools don't need to rely on the `Vizabi` object to share resources, they can simply import directly.
+
+####More on how to import things
+
+You may import things with the full path to the file, with or without the `.js` extension:
+
+```javascript
+import Events from '../../base/events'; //file in a different folder
+import CoolStuff from './my-cool-file';    //file in the same folder
+```
+
+Or, **better yet**, you can just type the file name and the build process will be smart enough to find it.
+
+```javascript
+import Events from 'events'; //the build process will find the correct file
+```
+
+For code readability and slightly quicker build, you can also give it a clue on where to find it by prepending one or more of its ascending folders:
+```javascript
+import Evts from 'base/events';
+import stackDialog from 'dialogs/stack';
+```
 
 ###Benefits:
 
@@ -79,10 +100,10 @@ In the end, `Vizabi` is exported as a global variable, as before, but only what 
 ##Very Important FAQ
 
 #####Is everything changed? Do I have to relearn Vizabi?
-No. Not much changes. The major change is that instead of getting modules through the global `Vizabi` object like in `Vizabi.Component.get('treemenu')`, we prefer to import it explicitly with `import treemenu from './components/treemenu/treemenu'`. **That's all it is.** [See this example.](https://github.com/Gapminder/vizabi/blob/feature/es6_module_loader/src/tools/barchart/barchart.js#L5)
+No. Not much changes. The major change is that instead of getting modules through the global `Vizabi` object like in `Vizabi.Component.get('treemenu')`, we prefer to import it explicitly with `import treemenu from 'components/treemenu'`. **That's all it is.** [See this example.](https://github.com/Gapminder/vizabi/blob/develop/src/tools/barchart/barchart.js#L5)
 
 #####Can we still register classes?
-Yes. The previous method still works, but now we prefer to register less things. Some are quite useful to register, though. [It's done here](https://github.com/Gapminder/vizabi/blob/feature/es6_module_loader/src/tools/bubblechart/bubblechart.js#L12).
+Yes. The previous method still works, but now we prefer to register less things. Some are quite useful to register, though. [It's done here](https://github.com/Gapminder/vizabi/blob/develop/src/tools/bubblechart/bubblechart.js#L12).
 
 #####Will the variables in modules become global after we generate the bundle `vizabi.js`?
 No. `Vizabi` will be the only global variable. Everything is bundled in the build process in a single file in UMD format. [Check out how it vizabi.js looks after the build](http://static.gapminderdev.org/vizabi/feature/es6_module_loader/dist/vizabi.js) and also [the minified version](http://static.gapminderdev.org/vizabi/feature/es6_module_loader/dist/vizabi.min.js) 
@@ -109,7 +130,7 @@ import {
   buttonlist,
   datawarning
 }
-from '../../components/_index';
+from 'components/_index';
 ```
 
 ####Removed subfolder 'components/_gapminder'.
@@ -121,7 +142,7 @@ Now components are just under the folder `components/`. No subfolder `_gapminder
 E.g. on `bubblechart-component.js`: 
 
 ```js
-import axisSmart from '../../helpers/d3.axisWithLabelPicker';
+import axisSmart from 'helpers/d3.axisWithLabelPicker';
 
 /* ... */ 
 
