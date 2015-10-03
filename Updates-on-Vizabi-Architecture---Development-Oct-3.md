@@ -7,9 +7,13 @@ For a few releases, Vizabi has adopted a simple structure based on IIFEs (immedi
 (function () {
   var root = this;
   var Vizabi = root.Vizabi;
- 
-  // ...
-  // DO SOMETHING SUPER COOL HERE
+
+  Vizabi.a = {
+     coolFunction: function() {
+        // ...
+        // DO SOMETHING SUPER COOL HERE
+     }
+  };
 
 }).call(this);
 
@@ -18,21 +22,21 @@ For a few releases, Vizabi has adopted a simple structure based on IIFEs (immedi
   var root = this;
   var Vizabi = root.Vizabi;
  
-  // ...
-  // THEN DO SOME OTHER COOL STUFF HERE
+  // b depends on a here
+  var b = Vizabi.a.coolFunction();
 
 }).call(this);
 ```
 
-The build process took care of concatenating all files. No specific order was needed for component files, tools, and readers, but a specific order was required for files under `./src/base/`. This approach is quite simplistic and easy to understand, but there are a few serious problems:
+The build process took care of concatenating all files. No specific order was needed for component files, tools, models, and readers, but a specific order was required for files under `./src/base/`. And they also had to come before anything else. This approach was quite simplistic and easy to understand, but there were a few serious problems:
 
-1. **The main problem: hard to understand dependency of classes and different components.** Base classes were supposed to be executed in a *very* specific order, but there was no annotation of dependency in the code. So, basically, I knew which order they were supposed to be and [made sure the build process followed the order](https://github.com/Gapminder/vizabi/blob/release/v0.8.1/gulpfile.js#L134). But it's [hard to keep up with module dependencies](http://i.imgur.com/leGoZkr.png) if it's not explicit in the code.
+1. **The main problem: hard to understand module dependencies.** Base modules were supposed to be executed in a *very* specific order, but there was no annotation of dependency in the code. So, basically, I knew which order they were supposed to be and [made sure the build process followed the order](https://github.com/Gapminder/vizabi/blob/release/v0.8.1/gulpfile.js#L134). But it's [hard to keep up with module dependencies](http://i.imgur.com/leGoZkr.png) if it's not explicit in the code.
 
 2. **All things end up being children of `Vizabi`**. Because the functions are self-contained and include no real dependency, there was one single parent object that pretty much hosted all resources the application: the global variable `Vizabi`. Whenever a shared resource was created, it was appended to the `Vizabi` object, so that every module could have access. For instance, `Vizabi.utils` methods are vastly used everywhere, so they had to "live" inside `Vizabi`, even though it's not the purpose of Vizabi to be a utility library. The bad side-effect is that everything had to be public.
 
 3. **All things need to be registered**. Since nothing could be directly imported, every class had to be stored in an object to be retrieved later. This was done through identifier strings. E.g.: `Component.get('gapminder-buttonlist-dialog')` retrieves the `Dialog` component. The problem is: some classes are never used directly. For instance, the `Dialog` class is only used by other classes that extend it. It would be much better if it were local only.
 
-4. **Loosely defined pattern, with lots of repetitions**. How many times did we have to write ```(function () { var root = this;  var Vizabi = root.Vizabi; /* ... */ }).call(this)```?
+4. **Loosely defined pattern, with lots of repetitions**. How many times did we have to write ```(function () { var root = this;  var Vizabi = root.Vizabi; /* ... */ }).call(this)```? `.call(this)` appears 85 times on [0.8.1's minified version](http://static.gapminderdev.org/vizabi/release/v0.8.1/dist/vizabi.min.js). Which means we're passing the window object around 85 times to different functions. Nothing that would kill performance, but still...
 
 ##Time for a change: ES6 Modules come to rescue
 
@@ -123,6 +127,8 @@ this.xAxis = axisSmart();
 ####Custom build is moved
 `./vizabi-custom/gapminder.js` became './vizabi-gapminder.js`. Maybe we should remove the `-` here too to maintain consistency... Let's see.
 
+##What now?
+Check out the code. Report any bugs. Help fix them and improve it :)
 
 ##More questions?
 Please post an issue, post to Slack or send an email.
