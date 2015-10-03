@@ -89,7 +89,7 @@ import Evts from 'base/events';
 import stackDialog from 'dialogs/stack';
 ```
 
-**We're using this last format the most at [the current develop branch at the time of this writing]()**
+**We're using this last format the most at [the current develop branch at the time of this writing](https://github.com/Gapminder/vizabi/blob/372e74896a151c8b9c087ca215605395ebdb953d/src/tools/bubblechart/bubblechart.js#L1)**
 
 ###Benefits:
 
