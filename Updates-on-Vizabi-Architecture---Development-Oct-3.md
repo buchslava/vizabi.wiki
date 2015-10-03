@@ -86,7 +86,7 @@ Yes. The previous method still works, but now we prefer to register less things.
 No. `Vizabi` will be the only global variable. Everything is bundled in the build process in a single file in UMD format. [Check out how it vizabi.js looks after the build](http://static.gapminderdev.org/vizabi/feature/es6_module_loader/dist/vizabi.js) and also [the minified version](http://static.gapminderdev.org/vizabi/feature/es6_module_loader/dist/vizabi.min.js) 
 
 **Can we optimize file size?**
-There are some optimizations we can do with the new module loader. For instance, we can avoid `import * from './utils'` and only import the actual used functions like `import { forEach, warn } from './utils'`. Another cool thing is that if we create a specific build for `BubbleChart` only, for instance, all the other components that are not used will not be included in the final file.
+There are some optimizations we can do with the new module loader. For instance, we can avoid `import * from './utils'` and only import the actual used functions like `import { forEach, warn } from './utils'`. Another cool thing is that if we create a specific build for `LineChart` only, for instance, all the other components that are not used will not be included in the final file. We are now at 263KB with 5 tools and. If we only include `LineChart` by only importing that one to `vizabi-gapminder.js`, we drop it to 182KB. And there are still a lot of things we can improve to continue to bring that number down.
 
 **Can I use other cool ES6 or ES6+ syntax?**
 No. For now, Vizabi still uses ES5 only. We have a lot of code, multiple people working, and we need to keep the ball rolling. The only ES6 syntax we're using is the module loader. We'll get better and better, step by step, together :)
