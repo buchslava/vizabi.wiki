@@ -38,6 +38,8 @@ The build process took care of concatenating all files. No specific order was ne
 
 4. **Loosely defined pattern, with lots of repetitions**. How many times did we have to write ```(function () { var root = this;  var Vizabi = root.Vizabi; /* ... */ }).call(this)```? `.call(this)` appears 85 times on [0.8.1's minified version](http://static.gapminderdev.org/vizabi/release/v0.8.1/dist/vizabi.min.js). Which means we're passing the window object around 85 times to different functions. Nothing that would kill performance, but still...
 
+![Oh boy](http://memeguy.com/photos/images/finally-found-this-in-colour-enjoy-oh-boy-38809.gif)
+
 ##Time for a change: ES6 Modules come to rescue
 
 This pattern is much nicer:
@@ -91,6 +93,8 @@ There are some optimizations we can do with the new module loader. For instance,
 #####Can I use other cool ES6 or ES6+ syntax?
 No. For now, Vizabi still uses ES5 only. We have a lot of code, multiple people working, and we need to keep the ball rolling. The only ES6 syntax we're using is the module loader. We'll get better and better, step by step, together :)
 
+![ES6 Please](http://i.imgur.com/cIAb8eO.jpg)
+
 ##Other small changes
 
 ####Renamed `*-tool.js` files
@@ -109,7 +113,7 @@ from '../../components/_index';
 ```
 
 ####Removed subfolder 'components/_gapminder'.
-Now components are just under the folder 'components'. Why? There was just no point, since all components were in the same folder. No need for an extra level.
+Now components are just under the folder `components/`. No subfolder `_gapminder/`. Why? There was just no point in having that extra level, since all components were in the same folder.
 
 ####Plugins are now helpers
 'plugins/' became 'helpers/'. Helpers are just extra modules that we include (they can be d3 plugins or not). `Vizabi.Helpers` doesn't exist anymore.
