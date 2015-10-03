@@ -42,24 +42,24 @@ The build process took care of concatenating all files. No specific order was ne
 
 This pattern is much nicer:
 
-file ./base/class.js:
+file ./base/events.js:
 ```javascript
-var Class = function() {};
+var Events = function() {};
 
 /* DO SOME THINGS */
 
-export default Class;
+export default Events;
 ```
 
-file ./base/reader.js:
+file ./base/model.js:
 ```javascript
-import Class from './class';
+import Events from './events';
 
-var Reader = Class.extend({
+var Model = Events.extend({
    init: function() { /* ... */ }
 });
 
-export default Reader;
+export default Model;
 ```
 
 Every resource needed (dependency) is **imported**. Whatever the module provides is **exported**. The syntax is the [ECMAScript 6 modules final syntax](http://www.2ality.com/2014/09/es6-modules-final.html) and you can have a good introduction on how to write and use ES6 modules on [jsmodules.io](http://jsmodules.io/). It's quite simple actually. Usually you just import things like the example above.
