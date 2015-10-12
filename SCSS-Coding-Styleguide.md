@@ -1,15 +1,16 @@
 #SCSS Coding Styleguide
 
+*A reasonable approach to CSS and Sass* (adapted from [airbnb/css](https://github.com/airbnb/css))
+
+
 ##IMPORTANT:
 
-Install SCSS Lint and update dependencies:
+Before continuing, install SCSS Lint and update dependencies:
 
 ```
 gem install scss_lint
 npm install
 ```
-
-*A reasonable approach to CSS and Sass* (adapted from [airbnb/css](https://github.com/airbnb/css))
 
 ## Table of Contents
 
