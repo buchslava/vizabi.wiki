@@ -11,12 +11,10 @@
   1. [CSS](#css)
     - [Formatting](#formatting)
     - [Comments](#comments)
-    - [OOCSS and BEM](#oocss-and-bem)
-    - [ID Selectors](#id-selectors)
-    - [JavaScript hooks](#javascript-hooks)
   1. [Sass](#sass)
     - [Syntax](#syntax)
     - [Ordering](#ordering-of-property-declarations)
+    - [Variables](#variables)
     - [Mixins](#mixins)
     - [Placeholders](#placeholders)
     - [Nested selectors](#nested-selectors)
@@ -28,7 +26,7 @@
 A “rule declaration” is the name given to a selector (or a group of selectors) with an accompanying group of properties. Here's an example:
 
 ```css
-.listing {
+.vzb-bubblechart {
   font-size: 18px;
   line-height: 1.2;
 }
@@ -39,7 +37,7 @@ A “rule declaration” is the name given to a selector (or a group of selector
 In a rule declaration, “selectors” are the bits that determine which elements in the DOM tree will be styled by the defined properties. Selectors can match HTML elements, as well as an element's class, ID, or any of its attributes. Here are some examples of selectors:
 
 ```css
-.my-element-class {
+.vzb-icon {
   /* ... */
 }
 
@@ -140,8 +138,8 @@ For more on this subject, read [CSS Wizardry's article](http://csswizardry.com/2
     Just as in other OOP languages, it's helpful to know right away that this “class” inherits from another.
 
     ```scss
-    .btn-green {
-      @extend %btn;
+    .vzb-icon-warning {
+      @extend %vzb-icon;
       // ...
     }
     ```
@@ -149,11 +147,9 @@ For more on this subject, read [CSS Wizardry's article](http://csswizardry.com/2
 3. `@include` declarations
 
     ```scss
-    .btn-green {
-      @extend %btn;
-      @include transition(background 0.5s ease);
-      background: green;
-      font-weight: bold;
+    .vzb-icon-warning {
+      @extend %vzb-icon;
+      @include transition(background .5s ease);
       // ...
     }
     ```
@@ -163,9 +159,10 @@ For more on this subject, read [CSS Wizardry's article](http://csswizardry.com/2
     Now list all standard property declarations, anything that isn't an `@extend`, `@include`, or a nested selector. Order them alphabetically `border, color, font-weight, width ...`.
 
     ```scss
-    .btn-green {
-      @extend %btn;
-      background: green;
+    .vzb-icon-warning {
+      @extend %vzb-icon;
+      @include transition(background .5s ease);
+      background: $vzb-color-green;
       font-weight: bold;
       // ...
     }
@@ -176,17 +173,37 @@ For more on this subject, read [CSS Wizardry's article](http://csswizardry.com/2
     Nested selectors, _if necessary_, go last, and nothing goes after them. Add whitespace between your rule declarations and nested selectors, as well as between adjacent nested selectors. Apply the same guidelines as above to your nested selectors.
 
     ```scss
-    .btn {
-      @extend %btn;
-      @include transition(background 0.5s ease);
-      background: green;
+    .vzb-icon-warning {
+      @extend %vzb-icon;
+      @include transition(background .5s ease);
+      background: $vzb-color-green;
       font-weight: bold;
 
-      .icon {
+      .vzb-icon-shadow {
         margin-right: 10px;
       }
     }
     ```
+
+### Variables
+
+All variables should start with `vzb` and be hyphenated and lowercased:
+
+**Bad**
+
+```scss
+$colorRed: #f00;
+```
+
+**Good**
+
+```scss
+$vzb-color-red: #f00;
+```
+
+In general, they follow the naming convention: general -> specific `E.g: $vzb-font-size-tiny`
+
+Most of them are declared under `_common.scss`.
 
 ### Mixins
 
