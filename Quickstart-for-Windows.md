@@ -21,22 +21,13 @@ You can alternatively install GitHub client [for Windows](https://windows.github
 * Windows/Mac/Linux
 
 ####Dependencies
-Vizabi depends on [Node+npm](http://nodejs.org/), [Bower](https://github.com/bower/bower), [SASS](http://sass-lang.com/), [SCSS linter](https://github.com/brigade/scss-lint) and [Gulp](http://gulpjs.com/). ~~before it was Grunt~~  
+Vizabi depends on [Node+npm](http://nodejs.org/), [SASS](http://sass-lang.com/), [SCSS linter](https://github.com/brigade/scss-lint) and [Gulp](http://gulpjs.com/). ~~before it was Grunt~~  
 *Bower depends on [mySysGit](http://git-scm.com/downloads)*. *SASS depends on [Ruby](https://www.ruby-lang.org/) and [RubyGems](https://rubygems.org/pages/download).*  
 
 
 **Node** is a platform for building network applications. [Install it](http://nodejs.org/) first. When done you will be able to use the included Node Package Manager (npm) to install Bower and Gulp (and other dependencies). You can verify the installation by opening command prompt (in any folder) and checking the version, like this:
   
 <img src="http://angieskazka.github.io/quickstart-images/21.PNG" alt=""/>
-
-**Bower** is a package manager that will sort out all the libraries that are needed for vizabi. Type in the command prompt (again, in any folder, since the key -g means global installation):
-
-```sh
-npm install -g bower
-```
-
-*Note:* You may need to use sudo (for Mac, nix, BSD etc) or run your command shell as Administrator (for Windows) to do this.  
-*Note:* You can check the success by running `bower -v`. Should get the version code.
 
 **Gulp** is the task runner, which would automate the boring things like compiling SASS, building the app and updating your browser window when you save the code. It can also be installed with npm (again, globally):
 
