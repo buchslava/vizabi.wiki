@@ -22,10 +22,10 @@ You can alternatively install GitHub client [for Windows](https://windows.github
 
 ####Dependencies
 Vizabi depends on [Node+npm](http://nodejs.org/), [SASS](http://sass-lang.com/), [SCSS linter](https://github.com/brigade/scss-lint) and [Gulp](http://gulpjs.com/). ~~before it was Grunt~~  
-*Bower depends on [mySysGit](http://git-scm.com/downloads)*. *SASS depends on [Ruby](https://www.ruby-lang.org/) and [RubyGems](https://rubygems.org/pages/download).*  
+*Something depends on [mySysGit](http://git-scm.com/downloads)*. *SASS and SCSS linter depend on [Ruby](https://www.ruby-lang.org/) and [RubyGems](https://rubygems.org/pages/download).*  
 
 
-**Node** is a platform for building network applications. [Install it](http://nodejs.org/) first. When done you will be able to use the included Node Package Manager (npm) to install Bower and Gulp (and other dependencies). You can verify the installation by opening command prompt (in any folder) and checking the version, like this:
+**Node** is a platform for building network applications. [Install it](http://nodejs.org/) first. When done you will be able to use the included Node Package Manager (npm) to install Gulp (and other dependencies). You can verify the installation by opening command prompt (in any folder) and checking the version, like this:
   
 <img src="http://angieskazka.github.io/quickstart-images/21.PNG" alt=""/>
 
@@ -70,7 +70,6 @@ Go to Vizabi directory, where you have cloned it earlier, and run the following 
 
 ```sh
 npm install
-bower install
 ```
 
 *Note:* You may need to run ```npm install``` with *sudo*.  
@@ -95,14 +94,3 @@ gulp build
 ```
 
 You can find the build output under ```build/```.
-
-####Troubleshooting
-When doing `bower install`, if you got "ENOGIT" error
-```sh
-bower ENOGIT        git is not installed or not in the PATH
-```
-Then install (or reinstall) [mySysGit](http://git-scm.com/downloads). While doing that on Windows check that you choose `Use Git From Command Prompt`:
-
-<img src="http://angieskazka.github.io/quickstart-images/20.PNG" alt="" width="350"/>
-
-When done, restart the command prompt for changes to take effect and run again `bower install` in Vizabi folder. If you still get errors, check that your internet connection is not disturbed by proxies, firewalls and such.
