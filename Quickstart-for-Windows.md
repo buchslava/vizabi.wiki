@@ -21,7 +21,7 @@ You can alternatively install GitHub client [for Windows](https://windows.github
 * Windows/Mac/Linux
 
 ####Dependencies
-Vizabi depends on [Node+npm](http://nodejs.org/), [Bower](https://github.com/bower/bower), [SASS](http://sass-lang.com/) and [Gulp](http://gulpjs.com/). ~~before it was Grunt~~  
+Vizabi depends on [Node+npm](http://nodejs.org/), [Bower](https://github.com/bower/bower), [SASS](http://sass-lang.com/), [SCSS linter](https://github.com/brigade/scss-lint) and [Gulp](http://gulpjs.com/). ~~before it was Grunt~~  
 *Bower depends on [mySysGit](http://git-scm.com/downloads)*. *SASS depends on [Ruby](https://www.ruby-lang.org/) and [RubyGems](https://rubygems.org/pages/download).*  
 
 
