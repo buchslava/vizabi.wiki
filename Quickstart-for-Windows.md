@@ -67,6 +67,11 @@ gem install sass
 *Note:* This will install SASS globally and can be run from any folder  
 *Note:* You can check the success by running `sass -v`. Should get the version code.
 
+**SASS** Install SCSS linter
+
+```sh
+gem install scss_lint
+```
 
 ####Setting up
 Now that you have all the dependencies in place, you can set up Vizabi.
