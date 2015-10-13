@@ -67,7 +67,7 @@ gem install sass
 *Note:* This will install SASS globally and can be run from any folder  
 *Note:* You can check the success by running `sass -v`. Should get the version code.
 
-**SASS** Install SCSS linter
+**SCSS linter**
 
 ```sh
 gem install scss_lint
