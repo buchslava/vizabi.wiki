@@ -73,7 +73,6 @@ npm install
 ```
 
 *Note:* You may need to run ```npm install``` with *sudo*.  
-*Note:* Look what you got in the response. If you got `ENOGIT` error, see [troubleshooting section](https://github.com/Gapminder/vizabi/wiki/Quickstart-%E2%80%94-simplified,-windows-included#running-and-developing)
 
 ####Running and Developing
 We use gulp to build Vizabi. You can run Vizabi for Development or Production: ```gulp [dev|build]```.
