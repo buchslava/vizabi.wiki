@@ -1,4 +1,4 @@
-If you use Mac OS X and upgrade your OS to the latest "El Capitan", you'll need to reinstall the necessary Ruby Gems.
+If you use Mac OS X and upgrade your OS to the latest "El Capitan", you'll need to reinstall the necessary Ruby Gems in order to continue to run `gulp` to develop Vizabi.
 
 However, if you try to install normally using `gem install sass`, for instance, an error will be thrown.
 
