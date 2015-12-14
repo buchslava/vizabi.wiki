@@ -11,7 +11,7 @@
 Most actions will trigger persistent changes. The exceptions, triggering non-persistent changes, are:
 
 - time.value changes when dragging the Timeslider
-- any value when dragging the SimpleSlider
+- any value affected when dragging the SimpleSlider
 - entities.highlight changes
 - marker.size.min and marker.size.max when dragging in the bubblesize component
 
