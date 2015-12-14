@@ -1,4 +1,13 @@
-## Persistency of change events
+# API
+.on('type:path', function)
+
+# Types of events
+
+## DefaultEvent
+
+## ChangeEvent
+
+### Persistency of ChangeEvent
 Most actions will trigger persistent changes. The exceptions, triggering non-persistent changes, are:
 
 - time.value changes when dragging the Timeslider
