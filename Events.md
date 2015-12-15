@@ -1,7 +1,7 @@
 EventHandlers are registered on EventSources with the on()-method. Models, ModelLeafs and Components are all EventSources.
 
 # API
-.on('type:path', function)
+`.on('type:path', function)`
 
 # Types of events
 
