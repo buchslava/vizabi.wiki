@@ -8,7 +8,7 @@ EventHandlers are registered on EventSources with the on()-method. Models, Model
 ## DefaultEvent
 
 ## ChangeEvent
-ChangeEvents are fired by models and ModelLeafs that have changed. The change-event propagates up in the ModelTree.
+ChangeEvents are fired by `Model`s and `ModelLeaf`s that have changed. The change-event propagates up in the ModelTree.
 Since EventHandlers are registered to the actual object, if the object changes or is discarded, the registered EventHandlers will be lost too. This happens for example in the marker.color.palette where a palette sometimes is an array (i.e. ModelLeaf) an sometimes an object (i.e. Model). When switching, the object is replaced and thus the previous handlers are lost.
 
 ### Persistency of ChangeEvent
