@@ -1,4 +1,10 @@
-EventHandlers are registered on EventSources with the on()-method. Models, ModelLeafs and Components are all EventSources.
+An `EventSource` is an object that can trigger events. `EventHandlers` can be registered to them. Programmatically, they extend the `EventSource` prototype. `Model`, `ModelLeaf` and `Component` all extend `EventSource`.
+
+`EventHandlers` are functions which are executed when an event is triggered. They are registered to EventSources. An `EventSource` keeps a list of all `EventHandlers` for an event of an `EventType`. When it triggers an event of `EventType`, it executes all `EventHandlers` registered to that `EventType`.
+
+EventHandlers are registered on EventSources with the on()-method. 
+
+As opposed to other languages, there are no EventListeners. These would be classes, extending an EventListener interface, forcing the definition of certain functions. These EventListeners would then be registered to an EventSource. Instead, Vizabi 
 
 # API
 `.on('type:path', function)`
