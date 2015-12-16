@@ -7,7 +7,8 @@ EventHandlers are registered on EventSources with the on()-method.
 As opposed to other languages, there are no EventListeners. These would be classes, extending an EventListener interface, forcing the definition of certain functions. These EventListeners would then be registered to an EventSource. Instead, Vizabi 
 
 # API
-`.on('type:path', function)`
+`.on('eventType:path', eventHandler)`
+`.off('eventType:path', eventHandler)`
 
 # Types of events
 
