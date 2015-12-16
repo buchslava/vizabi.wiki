@@ -6,6 +6,7 @@ An `EventHandler` is registered to an `EventSource` with the on()-method.
 An `EventHandler` is deregistered from an `EventSource` with the off()-method. 
 
 Vizabi does not feature EventListeners. Instead, Vizabi skips the Listener part and directly registers EventHandlers instead of EventListeners to the EventSource. This means that any object can register EventHandlers on an Eventsource. In other words, any object can be an EventListener, listen for events by registering a handler, without explicitly it as such.
+
 (An EventListener would be a class extending an EventListener interface, forcing the definition of certain EventHandlers. These EventListeners would then be registered to an EventSource, which triggers the specific EventHandlers when an Event is triggered).
 
 # API
