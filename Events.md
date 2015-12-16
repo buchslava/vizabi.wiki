@@ -27,7 +27,7 @@ The latter syntax is necessary when defining eventHandlers in the init() of a co
         'change:state.marker.axis_x.max': handleMaxChange
     }
 
-This model_binds object is passed to the this.model.on() method later in the Component.init().
+This model_binds object is passed to the this.model.on() method later in the Component.init(), after the model has been initialized.
 
 # Types of events
 
