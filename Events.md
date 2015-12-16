@@ -14,6 +14,21 @@ Vizabi does not feature EventListeners. Instead, Vizabi skips the Listener part 
 
 `.off('eventType[:path]', eventHandler)`
 
+## paths
+Path are used to register and deregister events in the ModelTree. A path describes the route from one Model to a descendant Model or ModelLeaf. The following statements are semantically the same:
+
+`this.model.state.marker.axis_x.max.on('change', handleMaxChange);`
+
+`this.model.on('change:state.marker.axis_x.max', handleMaxchange);`
+
+The latter syntax is necessary when defining eventHandlers in the init() of a component, when the ComponentModel has not been initialized yet. In this case it would not be possible to descent down the ModelTree and the path has to be defined in the latter syntax.
+
+    this.model_binds = { 
+        'change:state.marker.axis_x.max': handleMaxChange
+    }
+
+This model_binds object is passed to the this.model.on() method later in the Component.init().
+
 # Types of events
 
 ## DefaultEvent
