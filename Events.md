@@ -21,13 +21,13 @@ Path are used to register and deregister events in the ModelTree. A path describ
 
 `this.model.on('change:state.marker.axis_x.max', handleMaxchange);`
 
-The latter syntax is necessary when defining eventHandlers in the init() of a component, when the ComponentModel has not been initialized yet. In this case it would not be possible to descent down the ModelTree and the path has to be defined in the latter syntax.
+The latter syntax is necessary when defining eventHandlers in the init() of a component, when the ComponentModel has not been initialized. In this case it would not be possible to descent down the ModelTree yet and thus path has to be defined in the latter syntax.
 
     this.model_binds = { 
         'change:state.marker.axis_x.max': handleMaxChange
     }
 
-This model_binds object is passed to the this.model.on() method later in the Component.init(), after the model has been initialized.
+This model_binds object is passed to the this.model.on() method later in the Component.init(), after the ComponentModel has been initialized.
 
 # Types of events
 
