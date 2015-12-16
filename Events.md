@@ -10,9 +10,9 @@ Vizabi does not feature EventListeners. Instead, Vizabi skips the Listener part 
 (An EventListener would be a class extending an EventListener interface, forcing the definition of certain EventHandlers. These EventListeners would then be registered to an EventSource, which triggers the specific EventHandlers when an Event is triggered).
 
 # API
-`.on('eventType:path', eventHandler)`
+`.on('eventType[:path]', eventHandler)`
 
-`.off('eventType:path', eventHandler)`
+`.off('eventType[:path]', eventHandler)`
 
 # Types of events
 
