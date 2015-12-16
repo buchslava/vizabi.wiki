@@ -11,6 +11,7 @@ Vizabi does not feature EventListeners. Instead, Vizabi skips the Listener part 
 
 # API
 `.on('eventType:path', eventHandler)`
+
 `.off('eventType:path', eventHandler)`
 
 # Types of events
