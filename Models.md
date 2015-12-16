@@ -1,6 +1,6 @@
 # Model
 
-## ToolModel
+## Model of Tool: ToolModel
 
 ## Model of Components
 
