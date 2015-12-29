@@ -8,7 +8,7 @@
 1. get `Geo data` #1
 2. get `Index data`
 3. get `Measures data` in accordance with the `Query` and `Geo category` (as hashes)
-4. fill responce with `Measures data` for all time period (1800-2105)
+4. fill responce with `Measures data` for all time period (1800-2016)
 
 #3. Geo time query
 
